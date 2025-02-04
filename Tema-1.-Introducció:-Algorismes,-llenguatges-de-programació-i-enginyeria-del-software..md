@@ -259,6 +259,74 @@ En aquest cas el programa no està orientat a funcions i procediments sinó a <m
 
 Exemples: C++, C#, Java, Python, JavaScript,...    
 
+#### Paradigma declaratiu    
+
+Paradigma de programació basat en el desenvolupament de programes especificant o ‘declarant’ un conjunt de condicions, proposicions, afirmacions, restriccions, equacions o transformacions que descriuen el problema i detallen la seva solució.     
+
+Exemple: SQL    
+
+#### Paradigma funcional   
+
+Variant del paradigma declaratiu que avalua un problema utilitzant funcions aritmètiques i evitant treballar amb dades variables o d'estat del programa. Dóna la major prioritat a l'ús de funcions i la interacció entre elles.    
+S’utilitza principalment en àmbits d’investigació científica i aplicacions matemàtiques.    
+
+Exemple: Lisp
+
+#### Paradigma lògic    
+
+Es basa en la idea d'utilitzar predicats lògics per representar programes i realitzar càlculs.    
+
+Conté una base de coneixement sobre la qual es realitzen consultes. Aquesta representa la informació dels sistema representada com a relacions entre dades i regles lògiques que permeten deduir conseqüències a partir de combinacions entre els fet i, en general, altres regles.    
+
+S’utilitza en intel·ligència artificial: sistemes experts, processament de llenguatge humà.   
+
+Exemple: Prolog    
+
+### SISTEMA DE TIPIFICACIÓ DE DADES    
+
+Els sistemes de tipificació varien significativament entre llenguatges.    
+
+Els tipatges es poden categoritzar en:   
+
+  - Fort i dèbil: Segons com es combinen les dades.     
+  - Estàtic i dinàmic: Segons quan es comproven els tipus de dades.     
+
+#### Llenguatge fortament tipat
+Controlen el tipus de dades que es declara.    
+Exemples: C++, C#, Java    
+
+> Exemple:    
+> <image with="500" src="https://github.com/user-attachments/assets/d0bfc610-fe0a-4e87-97f1-d1dbf1926d80"/>    
+
+#### Llenguatge dèbilment tipat    
+No controlen el tipus de dades que declaren.    
+Exemples: Basic, JavaScript, Php, Perl    
+
+> Exemple:    
+> <image width="350" src="https://github.com/user-attachments/assets/4c38720e-3688-4992-887e-0298bf71d61e"/>    
+
+#### Llenguatge amb tipatge estàtic    
+
+Quan el txequeig de tipus es realitza durant el temps de compilació i la variable conté un tipus de dada fixat. (Pot canviar el valor, però no el tipus)    
+Permet que els errors de programació es detectin abans.    
+L’execució del programa és més eficient.     
+
+Llenguatges amb tipatge estàtic: C, C++, Java.    
+
+#### Llenguatge amb tipatge dinàmic    
+Una variable pot prendre valors de diferents tipus en diferents moments de l’execució.     
+
+Llenguatges amb tipatge dinàmic: Python, Ruby.     
+
+
+
+
+  
+
+
+
+
+
 
 
 

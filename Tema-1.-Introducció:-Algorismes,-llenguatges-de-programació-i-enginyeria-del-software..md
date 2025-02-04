@@ -27,9 +27,9 @@ Característiques desitjables dels algorismes:
 + Aplicació informàtica: 
 Conjunt de programes enllaçats convenientment.    
 
-# CODIS
+## CODIS
 
-## Definicions
+### Definicions
 
 + Codi màquina:     
 Seqüència de codis binaris (formada per 0s i 1s) que conformen operacions que un sistema pot executar sense necessitat de fer-ne prèviament cap interpretació. El codi màquina és específic per cada sistema concret.     
@@ -43,9 +43,10 @@ El procés anomenat **compilació** és la traducció del codi font dels fitxers
 + Codi executable:      
 El codi executable és el resultat d’enllaçar el codi objecte amb les biblioteques del sistema. Aquest codi resultant és el programa executable que podrà funcionar directament sobre el nostre sistema. El codi executable serà interpretat directament per l’ordinador.     
 
-## Compilació
+### Compilació
 Traducció del codi font dels fitxers del programa en fitxers en format binari.    
-### Fases de la compilació
+
+#### Fases de la compilació
 
 + Anàlisi lexicogràfic:     
 Es llegeix de manera seqüencial tot el codi font buscant paraules reservades, operacions, símbols de puntuació, etc.      

@@ -84,7 +84,7 @@ Un llenguatge que permet establir una comunicació entre l’home i la màquina.
 
 #### 1ª Generació - Llenguatges de baix nivell     
 
-Únicament n'hi ha un: el codi màquina.     
+Únicament n'hi ha un: **el codi màquina.**     
 
 Originàriament, tots els programes s'escrivien directament com a seqüències de 0s i 1s de grans proporcions, ja que era l'únic que la màquina podia entendre.      
 
@@ -94,9 +94,37 @@ La seva estructura està totalment adaptada als circuits impresos dels ordinador
 > Codi màquina de l'arquitectura MIPS de 32 bits.     
 > Sumar el contingut dels registres 1 i 2 i deixar el resultat al registre 6    
 >
-> [   op    |   rs    |    rt   |   rd   |shamt| funct  ]
->      0         1          2        6      0      32       decimal
->    000000   00001      00010     00110  00000  100000     binari
+> [   op    |   rs    |    rt   |   rd   |shamt| funct  ]     
+>      0         1          2        6      0      32       decimal     
+>    000000   00001      00010     00110  00000  100000     binari      
+
+#### 2ª Generació - Llenguatges de baix nivell     
+
+El principal llenguatge és el **llenguatge assemblador.**     
+
+Donada la complexitat de programar amb llenguatge màquina, es defineixen uns noms per les seqüències de programació més freqüents, anomenats mnemònics, que es corresponen amb instruccions de codi màquina.     
+
+Cada llenguatge assemblador és específic d’una arquitectura, per això també se l’anomena llenguatge màquina.     
+
+En general, s’utilitza per: programar controladors (drivers) o aplicacions de temps real, ja que requereix un ús molt eficient de la velocitat i de la memòria.     
+
+El llenguatge assemblador s'ha de convertir prèviament en codi màquina per poder ser executat.     
+ 
+El procés de conversió el realitza un programa anomenat assemblador.     
+
+> Exemple:     
+> Llenguatge assemblador de l'arquitectura x86     
+>    
+> Carregar el registre AL amb el valor 97 (61 en hexadecimal)       
+>	**MOV AL, 61h**     
+> L'equivalent en codi màquina seria    
+>     [ op   |  r   |   val ]     
+>       MOV    AL      61h     
+>      10110   000   01100001 o B061 en hexadecimal   
+
+  
+
+
 
 
 

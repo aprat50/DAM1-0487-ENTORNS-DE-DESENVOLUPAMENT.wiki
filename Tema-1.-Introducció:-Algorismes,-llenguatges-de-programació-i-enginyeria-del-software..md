@@ -56,7 +56,19 @@ Internament, es converteixen totes les paraules reservades en tokens (o componen
 S'agrupa els tokens obtinguts i es comprova si són gramaticalment correctes, és a dir si el codi està escrit de manera coherent. També es comprova la coherència dels tipus de dades.     
 <mark>Es comprova, per tant, si les instruccions que apareixen al codi font tenen sentit.</mark>     
 
++ Generació de codi intermedi:    
+Es genera una representació interna en un llenguatge similar a l'assemblador per facilitar-ne l'optimització i posterior traducció a codi objecte.    
 
++ Optimització de codi:     
+Es revista el codi intermedi generat i s'optimitza perquè sigui més fàcil i ràpid d'executar per l'arquitectura de destí del codi objecte.    
+
++ Generació de codi:    
+Es genera el codi objecte en llenguatge màquina, però amb algunes posicions de memòria sense assignar, ja que hi falta el codi que enllaçarà amb les biblioteques estàtiques que el programa utilitzi.    
+
+**L’enllaçador** és l’encarregat d’inserir al codi objecte les funcions de les llibreries que són necessàries per al programa i de dur a terme el procés de muntatge generant un arxiu executable.     
+**Una llibreria** és una col·lecció de codi predefinit que facilita la tasca del programador a l’hora de codificar un programa.     
+
+![image](https://github.com/user-attachments/assets/31f1da88-c30b-49fb-af9b-bf12d071688c)
 
 
 

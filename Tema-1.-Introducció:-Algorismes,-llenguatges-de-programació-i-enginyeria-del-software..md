@@ -71,6 +71,38 @@ Es genera el codi objecte en llenguatge màquina, però amb algunes posicions de
 
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/31f1da88-c30b-49fb-af9b-bf12d071688c">
 
+## LLENGUATGES DE PROGRAMACIÓ      
+
+### Definició         
+Conjunt d'instruccions, operadors, i regles sintàctiques i semàntiques que es poden utilitzar per crear programes que controlin el comportament lògic i mecànic d’un determinat dispositiu.     
+>[!Note]    
+> El dispositiu, tot i ser el cas més habitual, no te perquè ser un ordinador.     
+
+Un llenguatge que permet establir una comunicació entre l’home i la màquina. El llenguatge de programació identificarà el codi font, que el programador desenvoluparà per indicar a la màquina, una vegada aquest codi s’hagi convertit en codi executable, quins passos ha de donar.    
+
+### Generacions dels llenguatges     
+
+#### 1ª Generació - Llenguatges de baix nivell     
+
+Únicament n'hi ha un: el codi màquina.     
+
+Originàriament, tots els programes s'escrivien directament com a seqüències de 0s i 1s de grans proporcions, ja que era l'únic que la màquina podia entendre.      
+
+La seva estructura està totalment adaptada als circuits impresos dels ordinadors o processadors electrònics i molt allunyada de la forma d’expressió i anàlisi dels problemes propis dels humans (les instruccions s’expressen en codi binari).     
+
+> Exemple:     
+> Codi màquina de l'arquitectura MIPS de 32 bits.     
+> Sumar el contingut dels registres 1 i 2 i deixar el resultat al registre 6    
+>
+> [   op    |   rs    |    rt   |   rd   |shamt| funct  ]
+>      0         1          2        6      0      32       decimal
+>    000000   00001      00010     00110  00000  100000     binari
+
+
+
+
+
+
 
 
 

@@ -122,7 +122,24 @@ El procés de conversió el realitza un programa anomenat assemblador.
 >       MOV    AL      61h     
 >      10110   000   01100001 o B061 en hexadecimal   
 
-  
+#### 3ª Generació - 3GL Llenguatges d'alt nivell
+
+Són llenguatges que intenten ser similars al llenguatge humà, de manera que el codi sigui més entenedor i intuïtiu.   
+
+S’utilitzen quan es vol desenvolupar aplicacions grans i complexes, on es prioritza el fet de facilitar i comprendre com fer les coses (llenguatge humà) per sobre del rendiment del programari o del seu ús de la memòria.    
+
+Són llenguatges de propòsit general i no són específics d'una arquitectura concreta, sinó que cada arquitectura necessitarà disposar del compilador o intèrpret per un llenguatge d'alt nivell concret.    
+
+Per poder ser executats, els programes escrits en llenguatges d'alt nivell s'han de convertir en codi màquina utilitzant un **compilador** o un **intèrpret**.    
+
+Compilador:    
+
+Necessiten compilador: Pascal, C, C++, .NET, …     
+![image](https://github.com/user-attachments/assets/44793621-dd7d-4d92-a1e3-824c733e87c6)
+
+
+
+
 
 
 

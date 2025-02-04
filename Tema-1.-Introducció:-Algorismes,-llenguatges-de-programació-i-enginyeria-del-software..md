@@ -68,7 +68,7 @@ Es genera el codi objecte en llenguatge màquina, però amb algunes posicions de
 **L’enllaçador** és l’encarregat d’inserir al codi objecte les funcions de les llibreries que són necessàries per al programa i de dur a terme el procés de muntatge generant un arxiu executable.     
 **Una llibreria** és una col·lecció de codi predefinit que facilita la tasca del programador a l’hora de codificar un programa.     
 
-![image](https://github.com/user-attachments/assets/31f1da88-c30b-49fb-af9b-bf12d071688c)
+<img width="551" alt="image" src="https://github.com/user-attachments/assets/31f1da88-c30b-49fb-af9b-bf12d071688c">
 
 
 

@@ -7,8 +7,61 @@ _(p.e. el programa de roba delicada de la rentadora ens permet donada una situac
 
 + Programa informàtic:   
 És un conjunt d’esdeveniments ordenats de manera que se succeeixen de forma seqüencial en el temps, un darrere l’altre, aplicades sobre un conjunt de dades.
-> [!information]    
-> Les dades són qualsevol informació que passem a l’ordinador.    
+> [!Note]    
+> Les dades són qualsevol informació que passem a l’ordinador.   
+Així dons podríem dir que qualsevol programa informàtic (i, generalitzant, qualsevol programa) realitza un conjunt d’instruccions de forma que, a partir d’una situació i unes dades inicials, arribem a una situació y a unes dades finals.     
+
++ Algorisme:
+Un algorisme és un mètode de resolució d’un problema amb un nombre finit de passos.     
+_Exemple: Com es fa una truita a la francesa?_     
+Característiques desitjables dels algorismes:     
+   - Finits    
+   - Llegibles   
+   - Portables    
+   - Modificables    
+   - Escalables   
+   - Eficients   
+   - Estructurats   
+   - Modulars   
+
++ Aplicació informàtica: 
+Conjunt de programes enllaçats convenientment.    
+
+# CODIS
+
+## Definicions
+
++ Codi màquina:     
+Seqüència de codis binaris (formada per 0s i 1s) que conformen operacions que un sistema pot executar sense necessitat de fer-ne prèviament cap interpretació. El codi màquina és específic per cada sistema concret.     
+
++ Codi font:     
+El codi font d'un programa informàtic són un conjunt d'instruccions escrites en un llenguatge de programació determinat. Un cop hem escrit el nostre programa tindrem un conjunt de fitxers de text que contenen totes les instruccions.      
+
++ Codi objecte:     
+El procés anomenat **compilació** és la traducció del codi font dels fitxers del programa en fitxers en format binari que contenen les instruccions en un format que el processador pot entendre. El contingut d’aquests fitxers s’anomena **codi objecte**. Aquest codi objecte és el nostre codi font convertit a codi màquina, però encara no pot ser executat per l’ordinador.     
+
++ Codi executable:      
+El codi executable és el resultat d’enllaçar el codi objecte amb les biblioteques del sistema. Aquest codi resultant és el programa executable que podrà funcionar directament sobre el nostre sistema. El codi executable serà interpretat directament per l’ordinador.     
+
+## Compilació
+Traducció del codi font dels fitxers del programa en fitxers en format binari.    
+### Fases de la compilació
+
++ Anàlisi lexicogràfic:     
+Es llegeix de manera seqüencial tot el codi font buscant paraules reservades, operacions, símbols de puntuació, etc.      
+Internament, es converteixen totes les paraules reservades en tokens (o components lèxics).         
+<mark>Es comprova, per tant, si les instruccions que apareixen al codi font estan correctament escrites</mark>     
+
++ Anàlisi sintàctica-semàntica:    
+S'agrupa els tokens obtinguts i es comprova si són gramaticalment correctes, és a dir si el codi està escrit de manera coherent. També es comprova la coherència dels tipus de dades.     
+<mark>Es comprova, per tant, si les instruccions que apareixen al codi font tenen sentit.</mark>     
+
+
+
+
+
+
+ 
 
 
 

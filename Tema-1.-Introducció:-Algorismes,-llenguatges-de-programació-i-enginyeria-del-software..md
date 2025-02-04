@@ -7,8 +7,9 @@ _(p.e. el programa de roba delicada de la rentadora ens permet donada una situac
 
 + Programa informàtic:   
 És un conjunt d’esdeveniments ordenats de manera que se succeeixen de forma seqüencial en el temps, un darrere l’altre, aplicades sobre un conjunt de dades.
-> information:
-> Les dades són qualsevol informació que passem a l’ordinador.
+> [!information]    
+> Les dades són qualsevol informació que passem a l’ordinador.    
+
 
 
 

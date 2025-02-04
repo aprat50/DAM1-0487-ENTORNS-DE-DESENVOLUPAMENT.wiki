@@ -134,8 +134,144 @@ Per poder ser executats, els programes escrits en llenguatges d'alt nivell s'han
 
 Compilador:    
 
-Necessiten compilador: Pascal, C, C++, .NET, …     
-![image](https://github.com/user-attachments/assets/44793621-dd7d-4d92-a1e3-824c733e87c6)
+Necessiten compilador: Pascal, C, C++, .NET, ...    
+<img width="551" alt="image" src="https://github.com/user-attachments/assets/44793621-dd7d-4d92-a1e3-824c733e87c6"/>           
+
+Intèrpret:    
+
+L’intèrpret és un programa que tradueix el codi d’alt nivell a codi de bytes, però, a diferència del compilador, ho fa en temps d’execució.      
+
+El codi interpretat no és executat directament pel sistema operatiu, sinó que fa ús d’un intèrpret. (Màquina virtual de Programari)          
+
+Necessiten intèrpret: Java, JavaScript, PHP, ASP, Python, ...    
+
+<img width="551" alt="image" src="https://github.com/user-attachments/assets/3ab5238a-101c-453d-a189-5ebb77782fd8"/>        
+
+#### 4ª Generació - 4GL Llenguatges de propòsit específic.      
+Disposen d'instruccions per executar tasques molt concretes per reduir el codi que caldria crear amb un llenguatge 3GL i per evitar errors.     
+
+Aporten un nivell molt alt d’abstracció en la programació.    
+
+Inclouen eines orientades al desenvolupament d’aplicacions (IDE) que permeten definir i gestionar bases de dades, dur a terme informes (p.ex.: Oracle reports), consultes (p.ex.: Informix 4GL), mòduls… , escrivint molt poques línies de codi o cap.    
+
+Aquests llenguatges de programació de quarta generació estan orientats, bàsicament, a les aplicacions de negoci i al maneig de bases de dades.    
+
+Alguns exemples de llenguatges de quarta generació són Visual Basic .NET, ABAP de SAP, FileMaker, PHP, ASP, PL/SQL.     
+
+#### 5a Generació - 5GL Llenguatges de propòsit específic.    
+
+S'utilitzen principalment en intel·ligència artificial o sistemes experts.     
+
+En lloc d’executar només un conjunt d’ordres, l’objectiu d’aquests sistemes és "pensar" i anticipar les necessitats dels usuaris.    
+
+El programador només ha de proposar les restriccions (equacions) que defineixen el problema sense programar cap algorisme i el llenguatge és capaç de resoldre’l.    
+
+Aquests sistemes es troben encara en desenvolupament.    
+
+Alguns exemples de llenguatges de cinquena generació són Lisp o Prolog.    
+
+> Exemple: LISP Calcular el factorial d'un nombre N     
+> <img width="500" alt="image" src="https://github.com/user-attachments/assets/1f783edb-a00e-4d0c-ada9-04540076f657"/>    
+
+#### Classificació dels llenguatges
+
+Hi ha diverses característiques que ens permeten classificar els llenguatges de programació:    
+
+- Segons el nivell d'abstracció    
+- Segons la forma d'execució    
+- Segons el paradigma   
+
+##### Segons el nivell d'abstracció    
+El nivell d'abstracció estableix una distància entre el codi màquina i el llenguatge natural.     
+Com més alt sigui el nivell d'abstracció, més allunyat estarà del codi màquina.     
+
+- Llenguatges de baix nivell
+    - Llenguatge màquina
+    - Llenguatge assemblador
+- Llenguatges d’alt nivell
+    - Llenguatges 3GL, 4GL i 5GL.
+
+<img width="299" alt="image" src="https://github.com/user-attachments/assets/08e8d9b0-f9a6-4923-9f01-9f633f06c808"/>     
+
+##### Segons la forma d'execució    
+
+Segons la forma d'execució, podem classificar els llenguatges en:    
+- Llenguatges compilats   
+- Llenguatges interpretats   
+- Llenguatges virtuals  
+  
+**Llenguatges compilats**    
+Un programa anomenat **compilador** s'encarrega de traduir el codi font en codi executable (codi màquina) per a una arquitectura donada. Es compila completament el programa sencer per generar un fitxer binari (o fitxer executable).    
+
+Exemples: Fortran, C, C++, Pascal   
+
+**Llenguatges interpretats**    
+Un programa anomenat **intèrpret** tradueix a temps real les instruccions del codi font durant l'execució del programa. No s'interpreta el codi font sencer sinó només les parts que s'utilitzin durant una execució.   
+
+Exemples: Javascript, Perl, Python, PHP   
+
+**Llenguatges virtuals**    
+Un compilador tradueix el codi font a un codi intermedi (bytecode) optimitzat que posteriorment és interpretat per una màquina virtual que genera el codi executable. El codi intermedi generat és multiplataforma, i així vàlid per qualsevol sistema que disposi de la màquina virtual.   
+
+Exemples: Java, Microsoft .NET / Mono, Dalvik (Android)    
+
+##### Segons el paradigma
+
+El paradigma de programació és un enfoc particular per la construcció del programari que s'aplica als llenguatges d'alt nivell.    
+Cada paradigma pot facilitar la programació o afegir funcionalitats a l'hora crear un programa, i cadascun te avantatges i desavantatges.    
+Un llenguatge concret pot utilitzar més d'un paradigma de programació.    
+
+Podem parlar dels següents paradigmes:   
+
+- Paradigma imperatiu    
+   - Paradigma estructurat    
+   - Paradigma d'orientació a objectes    
+- Paradigma declaratiu
+   - Paradigma lògic    
+   - Paradigma funcional    
+
+### PARADIGMES DELS LLENGUATGES DE PROGRAMACIÓ    
+
+#### Paradigma imperatiu    
+Descriu la programació com una seqüència d'instruccions que canvien l'estat del programa.    
+Un programa imperatiu és una llista d'instruccions que indiquen al sistema com realitzar una tasca.      
+El codi màquina és per definició un llenguatge imperatiu.    
+
+Exemples: Fortran, Pascal, BASIC, C, Perl, PHP, ...    
+
+Una tècnica de programació de tipus imperatiu és la <mark>programació estructurada.</mark>    
+
+- Utilitza la tècnica de disseny descendent (top-down):
+
+  - Modula el programa creant porcions més petites de programes amb tasques especifiques, que se subdivideixen en altres subprogrames, cada vegada més petits.   
+
+  - Subprogrames = funcions o procediments que han de resoldre un únic objectiu o tasca.    
+
+- Utilitza 3 estructures: Seqüència, selecció i iteració.    
+
+#### Paradigma d'orientació a objectes    
+
+En aquest cas el programa no està orientat a funcions i procediments sinó a <mark>objectes.</mark>         
+
+> [!Note] 
+> Objecte: combinació d’atributs (dades) i mètodes (funcions i procediments) que ens permeten interactuar amb ell. En definitiva són conjunts d’objectes que interactuen entre ells a través de crides a mètodes.       
+> Representen alguna cosa del mon real: un llibre, un cotxe, una comanda, un empleat, ...    
+
+Exemples: C++, C#, Java, Python, JavaScript,...    
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
 
 
 

@@ -384,7 +384,7 @@ Les metodologies pesades donen molta importància a la documentació i planifica
 
 Model definit per Winston W. Royce el 1970. És un model de desenvolupament seqüencial. S’anomena així perquè el progrés del desenvolupament avança com un flux descendent passant d'una etapa a la següent fins a finalitzar.    
 
-<image witdh="350" src="https://github.com/user-attachments/assets/b8b03e5b-6f62-4af1-b4ed-3fb6c7f7828c"/>    
+<image witdh="150" src="https://github.com/user-attachments/assets/b8b03e5b-6f62-4af1-b4ed-3fb6c7f7828c"/>    
 
 ##### Característiques    
 
@@ -414,7 +414,7 @@ Model definit per Winston W. Royce el 1970. És un model de desenvolupament seq�
 
 - Cada increment va ampliant l’anterior fins a completar el desenvolupament.      
 
-<image width="350" src="https://github.com/user-attachments/assets/2082d80b-724a-440d-b4b4-9628f83aaa3f"/>    
+<image width="500" src="https://github.com/user-attachments/assets/2082d80b-724a-440d-b4b4-9628f83aaa3f"/>    
 
 
 

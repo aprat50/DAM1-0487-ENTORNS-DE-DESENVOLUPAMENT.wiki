@@ -384,7 +384,42 @@ Les metodologies pesades donen molta importància a la documentació i planifica
 
 Model definit per Winston W. Royce el 1970. És un model de desenvolupament seqüencial. S’anomena així perquè el progrés del desenvolupament avança com un flux descendent passant d'una etapa a la següent fins a finalitzar.    
 
-<image witdh="550" src="https://github.com/user-attachments/assets/b8b03e5b-6f62-4af1-b4ed-3fb6c7f7828c"/>    
+<image witdh="350" src="https://github.com/user-attachments/assets/b8b03e5b-6f62-4af1-b4ed-3fb6c7f7828c"/>    
+
+##### Característiques    
+
+- Cada fase comença només quan s’ha acabat completament la fase anterior.    
+
+- Al final de cada fase es fa una revisió tècnica i de progrés del projecte.   
+
+- Es poden fer iteracions entre etapes només en el moment de finalització de cadascuna.    
+
+- Ajuda a prevenir que s’allarguin les dates d’entrega i els costos esperats.    
+
+##### Inconvenients     
+
+- No reflexa el procés real de desenvolupament del software.    
+
+- És molt lent passar per tot el cicle perquè s’ha de completar del tot cada etapa per avançar.     
+
+- És un model molt ideal en el que es considera que els requeriments es podran definir tots al principi.    
+
+#### Model incremental     
+
+- Intenta corregir la necessitat de que la seqüència de passes de desenvolupament sigui no lineal.    
+
+- Va creant el sistema afegint-hi components funcionals anomenats increments.     
+
+- A cada increment s’actualitza el sistema amb noves funcionalitats o requisits sobre la versió prèvia.    
+
+- Cada increment va ampliant l’anterior fins a completar el desenvolupament.      
+
+<image width="350" src="https://github.com/user-attachments/assets/2082d80b-724a-440d-b4b4-9628f83aaa3f"/>    
+
+
+
+
+
 
 
 

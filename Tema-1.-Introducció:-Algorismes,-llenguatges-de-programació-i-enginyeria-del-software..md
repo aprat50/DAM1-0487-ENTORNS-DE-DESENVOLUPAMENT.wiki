@@ -384,17 +384,17 @@ Les metodologies pesades donen molta importància a la documentació i planifica
 
 Model definit per Winston W. Royce el 1970. És un model de desenvolupament seqüencial. S’anomena així perquè el progrés del desenvolupament avança com un flux descendent passant d'una etapa a la següent fins a finalitzar.    
 
-<image witdh="150" src="https://github.com/user-attachments/assets/b8b03e5b-6f62-4af1-b4ed-3fb6c7f7828c"/>    
+<image width="500" src="https://github.com/user-attachments/assets/4c73d55a-932b-4785-ac02-56819f2a1a6c"/>    
 
 ##### Característiques    
 
-- Cada fase comença només quan s’ha acabat completament la fase anterior.    
+- Cada fase comença només quan s’ha acabat completament la fase anterior.     
 
 - Al final de cada fase es fa una revisió tècnica i de progrés del projecte.   
 
 - Es poden fer iteracions entre etapes només en el moment de finalització de cadascuna.    
 
-- Ajuda a prevenir que s’allarguin les dates d’entrega i els costos esperats.    
+- Ajuda a prevenir que s’allarguin les dates d’entrega i els costos esperats.     
 
 ##### Inconvenients     
 
@@ -414,34 +414,105 @@ Model definit per Winston W. Royce el 1970. És un model de desenvolupament seq�
 
 - Cada increment va ampliant l’anterior fins a completar el desenvolupament.      
 
-<image width="500" src="https://github.com/user-attachments/assets/2082d80b-724a-440d-b4b4-9628f83aaa3f"/>    
+<image width="600" src="https://github.com/user-attachments/assets/2082d80b-724a-440d-b4b4-9628f83aaa3f"/>    
 
+##### Avantatges    
 
+- No és necessari conèixer tots els requeriments al principi.   
 
+- Permet entregar parts operatives de l'aplicació abans de finalitzar el desenvolupament del software.   
 
+##### Inconvenients     
 
+- Seguim tenint un problema del model en cascada: si es modifiquen o corregeixen els requisits inicials la rectificació és costosa ja que són un pas previ al disseny incremental.   
 
+- És més difícil estimar el cost del projecte.   
 
+#### Model en espiral    
 
+Consisteix en una sèrie de cicles que es repeteixen en forma d'espiral, començant des del centre. Es sol interpretar com que dins de cada cicle de l'espiral es segueix un model en cascada (però no té perquè ser necessàriament així).   
 
+L'eix principal del model és l'avaluació de riscos. Es comença avaluant les possibles alternatives de desenvolupament per una característica, s'opta per la de risc més assumible i es completa un cicle de l'espiral.    
 
+Es torna a avaluar les diferents noves alternatives i riscos i es completa una altra volta de l'espiral, repetint fins al moment en què el producte és acceptat pel client.    
 
+Cada cicle està dividit en 4 fases:    
 
+1. identificar els objectius a implementar.    
+2. avaluar les diferents alternatives i valorar els riscos.    
+3. desenvolupar i verificar el producte (implementació).     
+4. planificar el que es desenvoluparà al següent cicle.     
 
+<image width="400" src="https://github.com/user-attachments/assets/39573ebd-e635-401e-bbeb-992907718503"/>   
 
+##### Diferències amb els models anteriors    
 
+- A cada cicle es busquen diferents alternatives per assolir els objectius del projecte.     
+- S'avalua els riscos de cada alternativa.    
+- El projecte evoluciona progressivament a cada cicle i aprèn de si mateix.    
+- S’adapta bé a qualsevol tipus d’activitat.     
+- Permet iniciar més d'un cicle simultàniament per treballar en paral·lel.     
 
+### Models de desenvolupament àgils     
 
+Les metodologies àgils de desenvolupament de software cerquen proporcionar en poc temps petites peces de software en funcionament per augmentar la satisfacció del client.    
+Aquestes metodologies utilitzen enfocaments flexibles i el treball en equip per oferir millores constants. Normalment, el desenvolupament àgil de software implica que petits equips autoorganitzats de desenvolupadors i representants empresarials es reuneixin regularment en persona durant el cicle de vida de desenvolupament del software. La metodologia àgil afavoreix un enfocament senzill de la documentació de software que accepta els canvis que puguin sorgir en les diferents etapes del cicle de vida, en comptes de resistir-se a ells.     
 
+A inicis de l'any 2001 un grup de desenvolupadors van redactar el <mark>Manifest per el desenvolupament àgil de software.</mark> En aquest manifest descriuen 4 característiques fonamentals que s'haurien de prioritzar per sobre d'altres qüestions:    
 
+- **Les persones i les interaccions** abans que els processos i les eines.    
+- **El software en funcionament** abans que la documentació exhaustiva.    
+- **La col·laboració amb el client** abans que la negociació contractual.    
+- **La resposta davant del canvi** abans que l'aferrament a un pla.    
 
+Les principals metodologies àgils per el desenvolupament de software són: **kanban**, **scrum** o **programació extrema (XP)**.    
 
+#### Metodologia Kanban     
 
-  
+Kanban, una paraula japonesa que combina «Kan» (visual) i «Ban» (tarjeta), reflexa l'essència del mètode: l'us de targetes visuals per representar tasques i el seu estat dins d'un projecte.   
 
+<image width="500" src="https://github.com/user-attachments/assets/b33aee58-ca01-49c0-bca9-13c562fd968a"/>      
 
+##### Passes clau per integrar Kanban en un entorn de treball
 
+**1. Definir el flux de treball en cada projecte**    
+El primer pas és crear un tauler visual accessible per tot l'equip, on es representen les diferents fases del flux de treball. Aquest tauler ha de tenir columnes que indiquin l'estat de les tasques, des del començament fins a la finalització. Cada tasca es representa mitjançant una targeta que es mou a través del tauler a mesura que avança per les diferents etapes del procés. Això permet que, amb una simple ullada, tot l'equip pugui conèixer l'estat dels projectes i assignar noves tasques de manera efectiva.    
 
+Kanban es basa en el desenvolupament incremental, dividint el treball en parts més manejables. Cada targeta al tauler representa una part del treball i conté la informació necessària perquè l'equip entengui la càrrega de treball i les prioritats Aquest enfocament visual facilita la identificació de colls d'ampolla i assegura que el treball avanci de manera fluida a través de les diferents fases del projecte.
+
+**2. Fases del cicle de producció**
+Kanban es basa en el desenvolupament incremental, dividint el treball en parts més manejables. Cada targeta al tauler representa una part del treball i conté la informació necessària perquè l'equip entengui la càrrega de treball i les prioritats Aquest enfocament visual facilita la identificació de colls d'ampolla i assegura que el treball avanci de manera fluida a través de les diferents fases del projecte.
+
+**3. Stop starting, start finishing**    
+Aquest lema és fonamental a Kanban: prioritzar la finalització de les tasques en curs sobre l‟inici de noves tasques. Limitar el treball en curs és crucial per mantenir un flux de treball controlat i evitar la sobrecàrrega de l'equip. En centrar-se a completar tasques abans d'assumir-ne de noves, es millora l'eficiència i es redueix el risc d'errors.   
+
+**4. Controlar el flux**    
+Kanban no es limita a un sol projecte; es pot aplicar a múltiples projectes i tasques simultàniament. Això permet als equips gestionar un flux constant de treball, recopilant i analitzant la informació de cada targeta per fer un seguiment efectiu del progrés.    
+
+##### Principis de la metodologia Kanban     
+
+**1. Visualització de totes les tasques**     
+El tauler de Kanban exposa totes les tasques de manera clara i accessible, permetent que cada membre de l'equip identifiqui ràpidament les seves responsabilitats i l'estat actual del projecte.    
+
+**2. En procés**     
+Més que un simple model de gestió, Kanban és un sistema de millora contínua, enfocat a assolir els objectius del projecte de manera més eficient i efectiva.    
+
+**3. Priorització segons importància i urgència**     
+Kanban fomenta un enfocament a la qualitat sobre la quantitat. Les tasques es realitzen de manera eficient i amb alta qualitat, eliminant el que és superflu i concentrant-se en el que realment importa per a l'èxit del projecte.    
+
+**4. Seguiment del temps**     
+La capacitat de prioritzar tasques entrants i gestionar imprevistos és una de les fortaleses de Kanban. En visualitzar el flux de treball, és possible ajustar les prioritats segons les necessitats canviants del projecte, garantint una resposta àgil a qualsevol nova demanda.     
+
+##### Avantatges     
+
+**Transparència**    
+Els temps de lliurament es tornen més predictibles i fiables. Tot l'equip sap exactament quina és la seva tasca i en quina fase del cicle es troba, cosa que millora la coordinació i redueix la incertesa.     
+**Evita tasques ineficients**     
+Kanban ajuda a evitar la sobreproducció i ús ineficient de recursos. Això no només optimitza els materials disponibles, sinó que també redueix el malbaratament i millora l'eficiència global del projecte.      
+**Control de les tasques**     
+La metodologia facilita un control més precís de l'esforç i la planificació, cosa que resulta en una productivitat més gran. La rotació d'inventaris augmenta i la necessitat d'emmagatzematge es redueix optimitzant els recursos.     
+**Flexibilitat**     
+Amb un equip ben informat i enfocat, Kanban ofereix una resposta àgil a tasques imprevistes mantenint l'eficiència sense sacrificar la qualitat del treball.     
 
 
 

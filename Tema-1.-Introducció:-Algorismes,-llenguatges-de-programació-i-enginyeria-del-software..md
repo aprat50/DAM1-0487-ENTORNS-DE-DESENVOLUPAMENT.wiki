@@ -371,6 +371,24 @@ Es prepara el software per la seva distribució.
 Si és necessari es crea un sistema d'instal·lació automatitzat per facilitat la tasca a l'usuari final.      
 Es comença a distribuir comercialment, en format digital o físic (caldrà crear el packaging, documentació, etc.)     
 
+### Metodologies del software
+
+Una metodologia és un estratègia que defineix unes pautes alhora de generar un projecte de software. Les metodologies defineixen unes fases, regles, eines, procediments, tècniques i documentació.     
+
+Existeixen dos tipus de metodologies claramente diferenciables, les metodologies **àgils** i les **pesades/tradicionals**.     
+Les metodologies pesades donen molta importància a la documentació i planificació exhaustiva mentre que les metodologies àgils prioritzen aspectes més orientats al dia a dia.     
+
+### Models de desenvolupament pesats o tradicionals    
+
+#### Model en cascada    
+
+Model definit per Winston W. Royce el 1970. És un model de desenvolupament seqüencial. S’anomena així perquè el progrés del desenvolupament avança com un flux descendent passant d'una etapa a la següent fins a finalitzar.    
+
+<image witdh="550" src="https://github.com/user-attachments/assets/b8b03e5b-6f62-4af1-b4ed-3fb6c7f7828c"/>    
+
+
+
+
 
 
 

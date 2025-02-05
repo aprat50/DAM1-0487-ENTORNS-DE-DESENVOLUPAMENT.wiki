@@ -316,7 +316,46 @@ Llenguatges amb tipatge estàtic: C, C++, Java.
 #### Llenguatge amb tipatge dinàmic    
 Una variable pot prendre valors de diferents tipus en diferents moments de l’execució.     
 
-Llenguatges amb tipatge dinàmic: Python, Ruby.     
+Llenguatges amb tipatge dinàmic: Python, Ruby.   
+
+## ENGINYERIA DEL SOFTWARE    
+
+### Definició
+Àrea de la informàtica que pretén oferir mètodes per produir software de qualitat al cost més baix possible i complint uns terminis de temps establerts.     
+
+### Objectius   
+
+Crear un producte:    
+- de qualitat            - de fàcil us per l’usuari			 	
+- econòmic               - de fàcil manteniment per el desenvolupador    
+- fiable                 - utilitzant un procés de desenvolupament correcte    
+- eficient               - amb gestió eficaç de recursos disponibles    
+
+### Cicle de vida del software    
+
+Període de temps en el que s'engloben els processos, activitats i tasques involucrades en el desenvolupament, l’explotació i el manteniment d’un producte software.    
+Comprèn tot el temps de vida del software, des de la seva definició de requeriments fins que finalitza els seu ús comercial.     
+
+### Cicle de desenvolupament    
+
+Subconjunt del cicle de vida del software que comença en l’anàlisi del producte i acaba en el moment en que es lliura a l’usuari.    
+
+Etapes:    
+   - anàlisi   
+   - disseny    
+   - codificació    
+   - proves    
+   - documentació    
+   - explotació    
+
+
+
+
+
+
+
+
+
 
 
 

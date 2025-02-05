@@ -348,6 +348,30 @@ Etapes:
    - documentació    
    - explotació    
 
+#### Etapa d'anàlisi    
+Mitjançant aquesta etapa es descobreix tot el que s'espera del software. Per això, es realitza una exhaustiva investigació per arribar a una comprensió precisa dels requeriments o característiques que ha de tenir el programa. D'aquesta forma, s'escull o crea l'arquitectura o estructura on operarà.    
+
+#### Etapa de disseny     
+S'exploren les possibles alternatives, tasca que requereix de molta atenció. Es consideren tots els aspectes de la implementació tecnològica, com el hardware, el llenguatge i la xarxa. Tot això serveix per presentar alguns models de procés, guions gràfics, prototips o, inclús, una simulació del disseny.    
+
+#### Etapa de codificació    
+És l'etapa medular del desenvolupament, ja que implica crear el codi amb el llenguatge de programació indicat per produïr el software. Per això, s'han d'identificar correctament les variables i el seu abast, crear algoritmes i estructures de dades adequades, garantir una lògica de l'aplicació senzilla 
+ i documentar el codi.    
+
+#### Etapa de proves    
+Es busca confirmar que la codificació ha sigut correcta i que els software no conté errors i realitza correctament les tasques que hauria de fer.     
+Idealment les proves les ha de fer personal diferent del que he realitzat la codificació.     
+
+#### Etapa de documentació    
+Es crea la documentació per l'usuari, que haurà d'indicar de manera clara i completa com utilitzar l'aplicació.     
+Es crea la documentació per l'equip de desenvolupament que explicarà el funcionament intern del programa per permetre'n el manteniment futur o realitzar modificacions.     
+
+#### Etapa d'explotació    
+Es prepara el software per la seva distribució.     
+Si és necessari es crea un sistema d'instal·lació automatitzat per facilitat la tasca a l'usuari final.      
+Es comença a distribuir comercialment, en format digital o físic (caldrà crear el packaging, documentació, etc.)     
+
+
 
 
 

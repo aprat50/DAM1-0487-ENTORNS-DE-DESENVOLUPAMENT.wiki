@@ -512,40 +512,27 @@ Kanban ajuda a evitar la sobreproducció i ús ineficient de recursos. Això no 
 **Control de les tasques**     
 La metodologia facilita un control més precís de l'esforç i la planificació, cosa que resulta en una productivitat més gran. La rotació d'inventaris augmenta i la necessitat d'emmagatzematge es redueix optimitzant els recursos.     
 **Flexibilitat**     
-Amb un equip ben informat i enfocat, Kanban ofereix una resposta àgil a tasques imprevistes mantenint l'eficiència sense sacrificar la qualitat del treball.     
+Amb un equip ben informat i enfocat, Kanban ofereix una resposta àgil a tasques imprevistes mantenint l'eficiència sense sacrificar la qualitat del treball.   
 
+### Metodologia SCRUM    
 
+El marc “Scrum”, tal com el coneixem avui, es va introduir per primera vegada en un article de la Harvard Business Review el 1986 "El nou joc de desenvolupament de nous productes (The New New Product Development Game)", escrit per Hirotaka Takeuchi i Ikujiro Nonaka. Takeuchi i Nonaka van prendre el terme "Scrum" del rugbi, explicant que “com al rugbi, els membres de l'equip es passen la pilota entre si, a mesura que avancen com una unitat pel camp de joc”.    
 
+El marc de Scrum és heurístic: es basa en l'aprenentatge continu i en l'ajust als factors fluctuants. Reconeix que l'equip no ho sap tot al principi d'un projecte i que evolucionarà al llarg de l'experiència. L'scrum està estructurat per ajudar els equips a adaptar-se de manera natural a les condicions i els requisits dels usuaris canviants, amb el canvi de prioritats integrat en el procés i cicles de llançament curts perquè l'equip pugui aprendre i millorar constantment.   
 
+La metodologia Scrum es basa en tres pilars: els esdeveniments, els rols i els artefactes.   
 
+#### Esdeveniments SCRUM     
 
-    
+**1. Organitzar la feina pendent.** Per començar un sprint de Scrum, el líder de l'equip (també conegut com a Scrum Master) identificarà quina feina extreure de la llista de tasques pendents, és a dir, la feina que s'ha de realitzar.    
 
+**2. Sprint Planning.** Es tracta de realitzar una sessió de planificació de l'sprint. Abans de començar l'sprint de Scrum, necessitem saber en què ens enfocarem. Durant la sessió de planificació de l'sprint, s'avaluarà en quina part del treball pendent se centrarà el teu equip durant aquest sprint de Scrum específic.    
 
+**3. Inici de l'sprint de Scrum.** En general, un sprint dura dues setmanes, encara que podem tenir sprints més curts o més llargs depenent del que funcioni millor per a cada equip. Durant l'sprint, l'equip treballarà en les tasques pendents que s'han establert durant la sessió de planificació de l'sprint.    
 
+**4. Daily Stand Up.** S'organizen reuniones diaries d'actualització de l'Scrum. La Daily Stand Up és una reunió diària per a l'equip de desenvolupament durant 15 minuts. L'objectiu fonamental d'aquestes reunions és planificar el treball de les hores següents i inspeccionar l'avenç del treball.    
 
+**5. Sprint Review** Quan s'ha acabat l'sprint de Scrum, l'equip s'ha de reunir per fer una revisió de l'esprint. L'sprint review tindrà com a màxim una durada de 4 hores per a sprints d'un mes. Durant aquest temps, l'equip presentarà el treball "acabat" per a l'aprovació o la inspecció dels participants.      
 
+**6. Sprint Retrospective** Al final de cada esprint, l'equip es pren un temps per analitzar com es va desenvolupar i què es podria millorar en el futur.    
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
- 

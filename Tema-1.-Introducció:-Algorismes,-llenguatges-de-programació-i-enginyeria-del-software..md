@@ -514,15 +514,15 @@ La metodologia facilita un control més precís de l'esforç i la planificació,
 **Flexibilitat**     
 Amb un equip ben informat i enfocat, Kanban ofereix una resposta àgil a tasques imprevistes mantenint l'eficiència sense sacrificar la qualitat del treball.   
 
-### Metodologia SCRUM    
+#### Metodologia SCRUM    
 
 El marc “Scrum”, tal com el coneixem avui, es va introduir per primera vegada en un article de la Harvard Business Review el 1986 "El nou joc de desenvolupament de nous productes (The New New Product Development Game)", escrit per Hirotaka Takeuchi i Ikujiro Nonaka. Takeuchi i Nonaka van prendre el terme "Scrum" del rugbi, explicant que “com al rugbi, els membres de l'equip es passen la pilota entre si, a mesura que avancen com una unitat pel camp de joc”.    
 
 El marc de Scrum és heurístic: es basa en l'aprenentatge continu i en l'ajust als factors fluctuants. Reconeix que l'equip no ho sap tot al principi d'un projecte i que evolucionarà al llarg de l'experiència. L'scrum està estructurat per ajudar els equips a adaptar-se de manera natural a les condicions i els requisits dels usuaris canviants, amb el canvi de prioritats integrat en el procés i cicles de llançament curts perquè l'equip pugui aprendre i millorar constantment.   
 
-La metodologia Scrum es basa en tres pilars: els esdeveniments, els rols i els artefactes.   
+La metodologia Scrum es basa en tres pilars: <mark>els esdeveniments, els rols i els artefactes.</mark>         
 
-#### Esdeveniments SCRUM     
+##### Esdeveniments SCRUM     
 
 **1. Organitzar la feina pendent.** Per començar un sprint de Scrum, el líder de l'equip (també conegut com a Scrum Master) identificarà quina feina extreure de la llista de tasques pendents, és a dir, la feina que s'ha de realitzar.    
 

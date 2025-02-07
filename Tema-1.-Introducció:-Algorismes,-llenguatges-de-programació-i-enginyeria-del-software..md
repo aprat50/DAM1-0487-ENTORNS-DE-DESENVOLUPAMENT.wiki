@@ -522,7 +522,7 @@ El marc “Scrum”, tal com el coneixem avui, es va introduir per primera vegad
 
 El marc de Scrum és heurístic: es basa en l'aprenentatge continu i en l'ajust als factors fluctuants. Reconeix que l'equip no ho sap tot al principi d'un projecte i que evolucionarà al llarg de l'experiència. L'scrum està estructurat per ajudar els equips a adaptar-se de manera natural a les condicions i els requisits dels usuaris canviants, amb el canvi de prioritats integrat en el procés i cicles de llançament curts perquè l'equip pugui aprendre i millorar constantment.   
 
-<image width="500" src="https://github.com/user-attachments/assets/7738deec-309d-42f8-9284-733f8e5d6f34"/>     
+![image](https://github.com/user-attachments/assets/969c4521-6208-4156-b382-8f64a9713ad8)
 
 La metodologia Scrum es basa en tres pilars: <mark>els esdeveniments, els rols i els artefactes.</mark>         
 

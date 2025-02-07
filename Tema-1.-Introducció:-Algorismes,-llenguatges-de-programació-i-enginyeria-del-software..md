@@ -518,7 +518,11 @@ Amb un equip ben informat i enfocat, Kanban ofereix una resposta àgil a tasques
 
 El marc “Scrum”, tal com el coneixem avui, es va introduir per primera vegada en un article de la Harvard Business Review el 1986 "El nou joc de desenvolupament de nous productes (The New New Product Development Game)", escrit per Hirotaka Takeuchi i Ikujiro Nonaka. Takeuchi i Nonaka van prendre el terme "Scrum" del rugbi, explicant que “com al rugbi, els membres de l'equip es passen la pilota entre si, a mesura que avancen com una unitat pel camp de joc”.    
 
+<image width="500" src="https://github.com/user-attachments/assets/2c38d119-72be-4cd6-aa0b-c5186ebeb08d"/>     
+
 El marc de Scrum és heurístic: es basa en l'aprenentatge continu i en l'ajust als factors fluctuants. Reconeix que l'equip no ho sap tot al principi d'un projecte i que evolucionarà al llarg de l'experiència. L'scrum està estructurat per ajudar els equips a adaptar-se de manera natural a les condicions i els requisits dels usuaris canviants, amb el canvi de prioritats integrat en el procés i cicles de llançament curts perquè l'equip pugui aprendre i millorar constantment.   
+
+<image width="500" src="https://github.com/user-attachments/assets/7738deec-309d-42f8-9284-733f8e5d6f34"/>     
 
 La metodologia Scrum es basa en tres pilars: <mark>els esdeveniments, els rols i els artefactes.</mark>         
 

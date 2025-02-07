@@ -181,7 +181,7 @@ Hi ha diverses característiques que ens permeten classificar els llenguatges de
 - Segons la forma d'execució    
 - Segons el paradigma   
 
-##### Segons el nivell d'abstracció    
+#### Segons el nivell d'abstracció    
 El nivell d'abstracció estableix una distància entre el codi màquina i el llenguatge natural.     
 Com més alt sigui el nivell d'abstracció, més allunyat estarà del codi màquina.     
 
@@ -193,7 +193,7 @@ Com més alt sigui el nivell d'abstracció, més allunyat estarà del codi màqu
 
 <img width="299" alt="image" src="https://github.com/user-attachments/assets/08e8d9b0-f9a6-4923-9f01-9f633f06c808"/>     
 
-##### Segons la forma d'execució    
+#### Segons la forma d'execució    
 
 Segons la forma d'execució, podem classificar els llenguatges en:    
 - Llenguatges compilats   
@@ -215,7 +215,7 @@ Un compilador tradueix el codi font a un codi intermedi (bytecode) optimitzat qu
 
 Exemples: Java, Microsoft .NET / Mono, Dalvik (Android)    
 
-##### Segons el paradigma
+#### Segons el paradigma
 
 El paradigma de programació és un enfoc particular per la construcció del programari que s'aplica als llenguatges d'alt nivell.    
 Cada paradigma pot facilitar la programació o afegir funcionalitats a l'hora crear un programa, i cadascun te avantatges i desavantatges.    
@@ -386,7 +386,7 @@ Model definit per Winston W. Royce el 1970. És un model de desenvolupament seq�
 
 <image width="500" src="https://github.com/user-attachments/assets/4c73d55a-932b-4785-ac02-56819f2a1a6c"/>    
 
-##### Característiques    
+#### Característiques    
 
 - Cada fase comença només quan s’ha acabat completament la fase anterior.     
 
@@ -396,7 +396,7 @@ Model definit per Winston W. Royce el 1970. És un model de desenvolupament seq�
 
 - Ajuda a prevenir que s’allarguin les dates d’entrega i els costos esperats.     
 
-##### Inconvenients     
+#### Inconvenients     
 
 - No reflexa el procés real de desenvolupament del software.    
 
@@ -416,13 +416,13 @@ Model definit per Winston W. Royce el 1970. És un model de desenvolupament seq�
 
 <image width="600" src="https://github.com/user-attachments/assets/2082d80b-724a-440d-b4b4-9628f83aaa3f"/>    
 
-##### Avantatges    
+#### Avantatges    
 
 - No és necessari conèixer tots els requeriments al principi.   
 
 - Permet entregar parts operatives de l'aplicació abans de finalitzar el desenvolupament del software.   
 
-##### Inconvenients     
+#### Inconvenients     
 
 - Seguim tenint un problema del model en cascada: si es modifiquen o corregeixen els requisits inicials la rectificació és costosa ja que són un pas previ al disseny incremental.   
 
@@ -445,7 +445,7 @@ Cada cicle està dividit en 4 fases:
 
 <image width="400" src="https://github.com/user-attachments/assets/39573ebd-e635-401e-bbeb-992907718503"/>   
 
-##### Diferències amb els models anteriors    
+#### Diferències amb els models anteriors    
 
 - A cada cicle es busquen diferents alternatives per assolir els objectius del projecte.     
 - S'avalua els riscos de cada alternativa.    
@@ -473,7 +473,7 @@ Kanban, una paraula japonesa que combina «Kan» (visual) i «Ban» (tarjeta), r
 
 <image width="500" src="https://github.com/user-attachments/assets/b33aee58-ca01-49c0-bca9-13c562fd968a"/>      
 
-##### Passes clau per integrar Kanban en un entorn de treball
+#### Passes clau per integrar Kanban en un entorn de treball
 
 **1. Definir el flux de treball en cada projecte**    
 El primer pas és crear un tauler visual accessible per tot l'equip, on es representen les diferents fases del flux de treball. Aquest tauler ha de tenir columnes que indiquin l'estat de les tasques, des del començament fins a la finalització. Cada tasca es representa mitjançant una targeta que es mou a través del tauler a mesura que avança per les diferents etapes del procés. Això permet que, amb una simple ullada, tot l'equip pugui conèixer l'estat dels projectes i assignar noves tasques de manera efectiva.    
@@ -489,7 +489,7 @@ Aquest lema és fonamental a Kanban: prioritzar la finalització de les tasques 
 **4. Controlar el flux**    
 Kanban no es limita a un sol projecte; es pot aplicar a múltiples projectes i tasques simultàniament. Això permet als equips gestionar un flux constant de treball, recopilant i analitzant la informació de cada targeta per fer un seguiment efectiu del progrés.    
 
-##### Principis de la metodologia Kanban     
+#### Principis de la metodologia Kanban     
 
 **1. Visualització de totes les tasques**     
 El tauler de Kanban exposa totes les tasques de manera clara i accessible, permetent que cada membre de l'equip identifiqui ràpidament les seves responsabilitats i l'estat actual del projecte.    
@@ -503,7 +503,7 @@ Kanban fomenta un enfocament a la qualitat sobre la quantitat. Les tasques es re
 **4. Seguiment del temps**     
 La capacitat de prioritzar tasques entrants i gestionar imprevistos és una de les fortaleses de Kanban. En visualitzar el flux de treball, és possible ajustar les prioritats segons les necessitats canviants del projecte, garantint una resposta àgil a qualsevol nova demanda.     
 
-##### Avantatges     
+#### Avantatges     
 
 **Transparència**    
 Els temps de lliurament es tornen més predictibles i fiables. Tot l'equip sap exactament quina és la seva tasca i en quina fase del cicle es troba, cosa que millora la coordinació i redueix la incertesa.     
@@ -522,7 +522,7 @@ El marc de Scrum és heurístic: es basa en l'aprenentatge continu i en l'ajust 
 
 La metodologia Scrum es basa en tres pilars: <mark>els esdeveniments, els rols i els artefactes.</mark>         
 
-##### Esdeveniments SCRUM     
+#### Esdeveniments SCRUM     
 
 **1. Organitzar la feina pendent.** Per començar un sprint de Scrum, el líder de l'equip (també conegut com a Scrum Master) identificarà quina feina extreure de la llista de tasques pendents, és a dir, la feina que s'ha de realitzar.    
 
@@ -543,7 +543,45 @@ El "Product Backlog" és l'artefacte Scrum que recull la llista del treball que 
 
 **2. Sprint Backlog.** L'Sprint Backlog representa la sèrie de treballs o productes amb què l'equip s'ha compromès durant l'sprint de Scrum. Aquests elements s'extreuen de la llista de treball pendent del producte durant la sessió de planificació de l'sprint.      
 
-**3. Incremento del producte.** L'increment del producte és el que lliuraràs al final de cada sprint. Aquest artefacte Scrum pot consistir en un nou producte o funció, una millora o correcció d'errors, o qualsevol altra cosa depenent del teu equip. L'increment es presentarà durant la revisió de l'sprint. En aquest moment, es lliurarà o no en funció del que els participants de l'Scrum pensin sobre l'increment i pel que fa a si està “Acabat” o no.    
+**3. Increment del producte.** L'increment del producte és el que lliuraràs al final de cada sprint. Aquest artefacte Scrum pot consistir en un nou producte o funció, una millora o correcció d'errors, o qualsevol altra cosa depenent del teu equip. L'increment es presentarà durant la revisió de l'sprint. En aquest moment, es lliurarà o no en funció del que els participants de l'Scrum pensin sobre l'increment i pel que fa a si està “Acabat” o no. 
+
+#### Rols d'SCRUM    
+
+**1. Product Owner.** El "Product Owner" o responsable del producte, és la persona a càrrec de la llista de feina pendent del producte (product backlog). Està connectat a les necessitats de l'usuari i es centra a transmetre el punt de vista de l'usuari a l'equip i a altres executius involucrats. Els bons responsables de productes aporten claredat sobre què és el següent que cal lliurar segons la seva importància. En última instància, haurien de ser ells els que decideixin quan alguna cosa està a punt per ser lliurada (amb una tendència a fer lliuraments amb freqüència).    
+
+**2. Scrum Master.** L'"Scrum Master" és la persona que dirigeix ​​els diferents esdeveniments de l'Scrum. Considereu-l'ho el gerent del projecte i facilitador de Scrum. L'Scrum Master ha de promoure les reunions diàries d'actualització i organitzar les reunions de planificació, revisió i anàlisi retrospectiva de l'sprint.     
+
+**3. Equip Scrum.** L'equip de Scrum són totes les persones que estan treballant a l'sprint. Els membres de l'equip han d'autoorganitzar-se i ser col·laboratius per assolir l'objectiu de Scrum de millora contínua.      
+
+#### Principis de la metodologia SCRUM     
+
+**Control sobre el procés empíric.** Els equips Scrum creuen en la transparència, la inspecció i l'adaptació.     
+
+**Autoorganització.** Tot i que l'equip Scrum tindrà rols i regles, cada membre Scrum està facultat per assumir la responsabilitat de les seves tasques i el seu treball. A Scrum es creu que la responsabilitat compartida produeix equips més creatius i dinàmics.     
+
+**Col·laboració.** L'equip obtindrà els millors resultats si treballa en conjunt durant i després de l'sprint de Scrum.     
+
+**Priorització basada en valors.** L'objectiu de l'sprint de Scrum és oferir el valor comercial més gran.     
+
+**Durada limitada (timeboxing).** El procés Scrum té diverses activitats basades en el temps, com ara l'sprint en si, les reunions diàries d'actualització i l'anàlisi retrospectiva.     
+
+**Desenvolupament iteratiu.** A Scrum, el teu primer producte no serà perfecte.     
+
+#### Valors de la metodologia SCRUM     
+
+La metodologia SCRUM no es pot entendre sense tenir en compte els seus valors:     
+
+**Compromís:** L'equip Scrum és una unitat i els membres de l'equip han de confiar entre si. Els membres de l'equip Scrum estan compromesos amb l'sprint durant la durada i dedicats a la millora contínua per trobar la millor solució.     
+
+**Valor:** Durant un Scrum, l'equip pot trobar problemes difícils que no tenen una resposta exacta. Els equips Scrum tenen el valor de fer preguntes obertes i difícils i respondre amb sinceritat per arribar a la millor solució.    
+
+**Enfocament:** Durant qualsevol sprint de Scrum, l'equip Scrum farà treballs extrets d'una llista de tasques pendents del producte. L'equip Scrum es centra en el treball que han triat de la llista de treball pendent per fer els lliurables al final de cada esprint.      
+
+**Actitud receptiva:** No tot anirà sobre rodes durant l'Scrum. Els membres de l'equip Scrum han d'estar oberts a noves idees i oportunitats que els ajudin a aprendre individualment i a millorar el seu producte o procés.      
+
+**Respecte:** La col·laboració és la clau per entendre què és Scrum, i per donar suport a la col·laboració en equip, els membres de l'equip han de respectar-se entre si, respectar a l'Scrum Master i el procés Scrum.     
+
+
 
 
 

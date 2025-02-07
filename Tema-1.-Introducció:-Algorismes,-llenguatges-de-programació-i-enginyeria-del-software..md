@@ -585,6 +585,43 @@ La metodologia SCRUM no es pot entendre sense tenir en compte els seus valors:
 
 **Respecte:** La col·laboració és la clau per entendre què és Scrum, i per donar suport a la col·laboració en equip, els membres de l'equip han de respectar-se entre si, respectar a l'Scrum Master i el procés Scrum.     
 
+### ARQUITECTURA DE PROGRAMARI     
+
+#### Definició.     
+
+L'arquitectura, referida al programari, és un concepte que sorgeix ja als anys 60 i es refereix a una planificació basada en models, patrons i abstraccions teòriques, a l'hora de fer una peça de programari de certa complexitat i com a pas previ a qualsevol implementació. D'aquesta manera es disposa d'una guia teòrica detallada que ens permet entendre com encaixaran cadascuna de les peces del nostre producte o servei.      
+Per tant, en arquitectura anomenem patró qualsevol solució general i reutilitzable per a problemes recurrents en enginyeria del programari en un context donat, són similars als patrons usats en la programació, però orientats específicament a l'estructura a un nivell superior i més genèric.      
+
+A l'hora d'escollir un patró d'arquitectura sempre cal pensar en una sèrie de qüestions que determinen l'ús final que donarem al nostre programari:
+
+**Cost:** Hi ha certs patrons més complexos, que requereixen més infraestructura i el desenvolupament dels quals pot ser més irregular, per tant, hem de saber quant estem disposats a invertir primer en el desenvolupament de la nostra aplicació.      
+**Temps de desenvolupament:** Igualment, i molt relacionat amb això, ens hem de preguntar quant de temps disposem per desenvolupar el producte, i com de prop es trobaria la data de lliurament o de sortida al mercat.     
+**Nombre d'usuaris:** Sens dubte un dels ítems crítics a l'hora de desenvolupar el producte és preguntar quin tipus de producte és i quants usuaris suporta. Funciona a través de web? És stand-alone? Ha de suportar càrregues elevades per disseny?, aquestes preguntes poden declinar-nos a triar patrons més o menys distribuïts, passant, per exemple, d'un de menys distribuït com el de capes al més distribuït o broker.     
+**Nivell d'aïllament:** Un altre factor important que cal tenir en compte és si el nostre producte funciona de forma aïllada a la resta de productes de l'usuari o si s'ha d'integrar o permetre integracions de tercers. Algunes arquitectures, com la de capes, són més tancades i podrien dificultar aquestes integracions si ho escollim sobre d'altres.     
+
+#### Patró Client-Servidor     
+
+El patró client servidor és molt usat sobretot en el disseny de webs i serveis en línia, i es basa en el concepte de l'existència d'un servidor (que proporciona el servei) i una sèrie de clients, que demanen al servidor i reben una resposta del mateix.    
+
+<image width="500" src="https://github.com/user-attachments/assets/2f50e92b-6702-4089-b017-a4c8c34305f9"/>    
+
+#### Avantatges:
+
+**Centralització:** Que tots els recursos disponibles s'hagin centralitzat en un únic punt, cosa que fa més senzill la seva administració i més difícil per a un client l'ús d'accions perjudicials.    
+**Escalabilitat:** En funcionar de manera independent és més senzill millorar cada peça de manera separada o afegir nous nodes a la xarxa creada.    
+**Manteniment simplificat:** En funcionar de manera independent i amb separació clara de responsabilitats, és més senzill mantenir cadascuna de les peces i fins i tot poder traslladar amb senzillesa el servidor a nou maquinari/programari si fos necessari.    
+
+#### Desavantatges:     
+
+**Disponibilitat:** En dependre d'un servidor per satisfer les peticions dels clients es requereix que aquest estigui actiu i disponible a cada moment, una caiguda del servidor o fins i tot una congestió a causa de la quantitat de peticions de clients resulta en una pèrdua de funcionalitat absoluta del servei.    
+**Requisits:** Com que ha de satisfer un gran nombre de peticions, el programari i el maquinari del servidor són determinants a l'hora d'usar aquest patró, i fer servir algun deficient impactarà negativament en el funcionament del nostre sistema.     
+**Distribució:** El client no té físicament el producte ni té accés als recursos utilitzats, qualsevol caiguda del servidor implicarà que el client no pugui accedir a la feina en curs.    
+
+#### Patró de capes     
+
+En aquest patró se subdivideix l'estructura del programa en un nombre de capes que representen una subtasca, cadascuna pertanyent a un nivell d'abstracció diferent. Cada capa està dissenyada per proporcionar un servei a la següent capa de més nivell. El model més utilitzat és el model de 3 capes.
+
+
 
 
 

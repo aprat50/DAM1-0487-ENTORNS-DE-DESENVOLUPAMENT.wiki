@@ -534,5 +534,16 @@ La metodologia Scrum es basa en tres pilars: <mark>els esdeveniments, els rols i
 
 **5. Sprint Review** Quan s'ha acabat l'sprint de Scrum, l'equip s'ha de reunir per fer una revisió de l'esprint. L'sprint review tindrà com a màxim una durada de 4 hores per a sprints d'un mes. Durant aquest temps, l'equip presentarà el treball "acabat" per a l'aprovació o la inspecció dels participants.      
 
-**6. Sprint Retrospective** Al final de cada esprint, l'equip es pren un temps per analitzar com es va desenvolupar i què es podria millorar en el futur.    
+**6. Sprint Retrospective** Al final de cada esprint, l'equip es pren un temps per analitzar com es va desenvolupar i què es podria millorar en el futur. 
+
+#### Artefactes SCRUM     
+
+**1. Product Backlog.** Product Backlog, el treball pendent del producte
+El "Product Backlog" és l'artefacte Scrum que recull la llista del treball que cal fer. L'encarregat del Product Backlog és el "product owner" que ha de classificar els elements d'aquesta llista. Els elements de la llista del Product Backlog són opcions on l'equip pot treballar durant un sprint de Scrum. Els encarregats del projecte han de reordenar i actualitzar sovint el treball pendent del producte, en funció de la nova informació i la llista de requisits que obtinguin dels clients, del mercat o de l'equip del projecte.     
+
+**2. Sprint Backlog.** L'Sprint Backlog representa la sèrie de treballs o productes amb què l'equip s'ha compromès durant l'sprint de Scrum. Aquests elements s'extreuen de la llista de treball pendent del producte durant la sessió de planificació de l'sprint.      
+
+**3. Incremento del producte.** L'increment del producte és el que lliuraràs al final de cada sprint. Aquest artefacte Scrum pot consistir en un nou producte o funció, una millora o correcció d'errors, o qualsevol altra cosa depenent del teu equip. L'increment es presentarà durant la revisió de l'sprint. En aquest moment, es lliurarà o no en funció del que els participants de l'Scrum pensin sobre l'increment i pel que fa a si està “Acabat” o no.    
+
+
 

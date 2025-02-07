@@ -621,6 +621,9 @@ El patró client servidor és molt usat sobretot en el disseny de webs i serveis
 
 En aquest patró se subdivideix l'estructura del programa en un nombre de capes que representen una subtasca, cadascuna pertanyent a un nivell d'abstracció diferent. Cada capa està dissenyada per proporcionar un servei a la següent capa de més nivell. El model més utilitzat és el model de 3 capes.
 
+<image width="300" src="https://github.com/user-attachments/assets/25184a0d-c8c4-4272-8aff-64129e1def24"/>    
+
+
 
 
 

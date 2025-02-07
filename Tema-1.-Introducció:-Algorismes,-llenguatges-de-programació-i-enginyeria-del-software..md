@@ -621,7 +621,18 @@ El patró client servidor és molt usat sobretot en el disseny de webs i serveis
 
 En aquest patró se subdivideix l'estructura del programa en un nombre de capes que representen una subtasca, cadascuna pertanyent a un nivell d'abstracció diferent. Cada capa està dissenyada per proporcionar un servei a la següent capa de més nivell. El model més utilitzat és el model de 3 capes.
 
-<image width="300" src="https://github.com/user-attachments/assets/25184a0d-c8c4-4272-8aff-64129e1def24"/>    
+<image width="250" src="https://github.com/user-attachments/assets/25184a0d-c8c4-4272-8aff-64129e1def24"/>    
+
+#### Avantatges:     
+
+**Capacitat de testeig:** En tenir cada capa per separat la implementació del testing és molt elevada respecte a altres patrons, ja que és possible fer tests sobre cada capa de manera separada.     
+**Facilitat de desenvolupament:** A causa de l'alta distribució és molt més senzill coordinar un equip per desenvolupar-lo, ja que cada membre o equip té clar l'objectiu de cada capa i només cal crear una interfície clara de comunicació entre elles.    
+
+#### Desavantatges:    
+
+**Rendiment:** Com que cada funcionalitat està en una capa diferent normalment aquest patró pateix de menor rendiment que altres pel fet que qualsevol petició ha de travessar de forma individual cada capa de disseny.     
+**Escalabilitat:** Com que cada capa depèn de l'anterior i de la interfície entre elles, modificar un programari que utilitzi aquest patró pot ser tediós i costós ja que per modificar qualsevol de les capes cal fer canvis en totes les anteriors, això es pot solucionar subdividint les capes en mòduls, però de qualsevol manera implica més esforç respecte a altres patrons.     
+
 
 
 

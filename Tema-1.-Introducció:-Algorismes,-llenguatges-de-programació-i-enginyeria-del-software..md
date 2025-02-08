@@ -173,7 +173,7 @@ Alguns exemples de llenguatges de cinquena generació són Lisp o Prolog.
 > Exemple: LISP Calcular el factorial d'un nombre N     
 > <img width="500" alt="image" src="https://github.com/user-attachments/assets/1f783edb-a00e-4d0c-ada9-04540076f657"/>    
 
-#### Classificació dels llenguatges
+### Classificació dels llenguatges    
 
 Hi ha diverses característiques que ens permeten classificar els llenguatges de programació:    
 
@@ -230,7 +230,7 @@ Podem parlar dels següents paradigmes:
    - Paradigma lògic    
    - Paradigma funcional    
 
-### PARADIGMES DELS LLENGUATGES DE PROGRAMACIÓ    
+### Paradigmes dels llenguatges de programació         
 
 #### Paradigma imperatiu    
 Descriu la programació com una seqüència d'instruccions que canvien l'estat del programa.    
@@ -282,7 +282,7 @@ S’utilitza en intel·ligència artificial: sistemes experts, processament de l
 
 Exemple: Prolog    
 
-### SISTEMA DE TIPIFICACIÓ DE DADES    
+### Sistema de tipificació de dades      
 
 Els sistemes de tipificació varien significativament entre llenguatges.    
 
@@ -522,7 +522,7 @@ El marc “Scrum”, tal com el coneixem avui, es va introduir per primera vegad
 
 El marc de Scrum és heurístic: es basa en l'aprenentatge continu i en l'ajust als factors fluctuants. Reconeix que l'equip no ho sap tot al principi d'un projecte i que evolucionarà al llarg de l'experiència. L'scrum està estructurat per ajudar els equips a adaptar-se de manera natural a les condicions i els requisits dels usuaris canviants, amb el canvi de prioritats integrat en el procés i cicles de llançament curts perquè l'equip pugui aprendre i millorar constantment.   
 
-![image](https://github.com/user-attachments/assets/969c4521-6208-4156-b382-8f64a9713ad8)
+<image width="500" src="https://github.com/user-attachments/assets/969c4521-6208-4156-b382-8f64a9713ad8"/>     
 
 La metodologia Scrum es basa en tres pilars: <mark>els esdeveniments, els rols i els artefactes.</mark>         
 
@@ -585,7 +585,7 @@ La metodologia SCRUM no es pot entendre sense tenir en compte els seus valors:
 
 **Respecte:** La col·laboració és la clau per entendre què és Scrum, i per donar suport a la col·laboració en equip, els membres de l'equip han de respectar-se entre si, respectar a l'Scrum Master i el procés Scrum.     
 
-### ARQUITECTURA DE PROGRAMARI     
+### Arquitectura de programari         
 
 #### Definició.     
 
@@ -631,7 +631,55 @@ En aquest patró se subdivideix l'estructura del programa en un nombre de capes 
 #### Desavantatges:    
 
 **Rendiment:** Com que cada funcionalitat està en una capa diferent normalment aquest patró pateix de menor rendiment que altres pel fet que qualsevol petició ha de travessar de forma individual cada capa de disseny.     
-**Escalabilitat:** Com que cada capa depèn de l'anterior i de la interfície entre elles, modificar un programari que utilitzi aquest patró pot ser tediós i costós ja que per modificar qualsevol de les capes cal fer canvis en totes les anteriors, això es pot solucionar subdividint les capes en mòduls, però de qualsevol manera implica més esforç respecte a altres patrons.     
+**Escalabilitat:** Com que cada capa depèn de l'anterior i de la interfície entre elles, modificar un programari que utilitzi aquest patró pot ser tediós i costós ja que per modificar qualsevol de les capes cal fer canvis en totes les anteriors, això es pot solucionar subdividint les capes en mòduls, però de qualsevol manera implica més esforç respecte a altres patrons.    
+
+#### Patró master-slave      
+Aquest patró consisteix en dos grups, el primer és anomenat el mestre (màster) i l'altre el grup d'esclaus (slaves). Els esclaus realitzen la tasca proposada pel mestre, computen els resultats i els envien novament a aquest, qui els presenta, emmagatzema o processa. Això es fa així per tenir una part que autoritza i dirigeix ​​els càlculs necessaris i altres parts que el processen de manera agnòstica a aquestes decisions.     
+
+<image width="500" src="https://github.com/user-attachments/assets/aa01c289-ac96-4f57-8179-3ab176eea620"/>    
+
+#### Avantatges    
+**Gestió centralitzada:** Aquest patró destaca per al disseny de tasques multitasca ja que permet dividir les tasques en diferents mòduls que poden ser executats de forma independent.     
+**Control:** En partir totes les tasques d'un únic node orquestrador, es manté més control ja que les tasques s'executen de manera independent i reben el context i el processament final d'un únic punt de l'execució.    
+**Escalabilitat:** Essent totes les tasques executades de forma independent les unes de les altres és possible escalar fàcilment el sistema, de manera que afegir nous nodes esclaus s'acabi traduint en un més que possible augment del rendiment.     
+
+#### Desavantatges      
+**Implementació:** Per com aquest sistema ha de funcionar, independentment unes tasques d'altres, no sempre és possible implementar-lo per a tots els projectes, ja que per això ha d'existir la possibilitat de dividir-lo en mòduls que puguin actuar aïllats de l'execució principal del programa.     
+**Dependència:** En molts casos una implementació d'aquest patró implica una forta dependència amb el sistema on s'hagi implementat que moltes vegades fa difícil portar-lo a altres màquines diferents.    
+
+#### Patró model-vista-controlador (MVC)
+Aquest famós patró, també conegut com a patró MVC, divideix una aplicació interactiva en tres parts diferenciades:     
+- Model: Conté la funcionalitat central i les dades.     
+- Vista: Mostra la informació a l'usuari, sempre és possible definir una o més vistes per a una mateixa aplicació.     
+- Controlador: Maneja l'entrada de l'usuari. Això es fa per separar les representacions internes de la informació de les maneres en què es presenta i s'accepta la informació de l'usuari. D'aquesta manera es desacoblen els components i permet una reutilització eficient del codi.     
+Aquest patró és molt popular en el desenvolupament d'aplicacions web, tant en el cas de la part del darrere (back-end) com la frontal (front-end), essent el patró base de molts frameworks coneguts com són el cas d'Angular i en algun llenguatge com Java amb el framework Spring.     
+
+<image width="500" src="https://github.com/user-attachments/assets/293d63ab-23b8-4348-8369-0d5229b21128"/>    
+
+#### Avantatges:    
+**Fàcil col·laboració:** En separar fortament responsabilitats és possible desenvolupar moltes noves característiques sense necessitat moltes vegades de tocar totes les peces implicades, de manera que la col·laboració entre diferents desenvolupadors s'amplifica notablement.     
+**Aplicacions multi-vista:** En aïllar les vistes de la resta de la lògica de l'aplicació és possible presentar les mateixes funcionalitats en diferents vistes que es poden adreçar fins i tot a diversos dispositius diferents.      
+
+#### Desavantatges:     
+**Complexitat:** És un patró complex que requereix que els desenvolupadors implicats tinguin molt clars els conceptes de responsabilitat assignats a cadascuna de les tres parts implicades.     
+**En ocasions lent:** En comparació amb altres patrons desenvolupar amb aquest pot implicar tocar moltes i diverses peces i haver de seguir un flux de treball tancat que de vegades dificulta afegir canvis que per a qualsevol altre desenvolupament basat en un altre patró serien senzills.    
+
+#### Patró broker     
+
+Aquest patró s'utilitza per estructurar sistemes distribuïts amb components desacoblats. Aquests components poden interactuar entre si mitjançant la invocació de serveis remots de manera que publiciten les seves capacitats, sol·liciten un servei i un component, anomenat broker, s'encarrega de coordinar la comunicació entre els components. És per tant possible veure la seva similitud amb el patró master-slave.    
+
+![image](https://github.com/user-attachments/assets/74922f13-c728-4535-998c-0bbabd1fd0e4)
+
+#### Avantatges:     
+
+**Escalabilitat:** Igual que el patró master-slave en ser totes les tasques executades independents les unes de les altres és possible escalar fàcilment el sistema i només cal disposar de nous servidors que puguin processar les peticions del broker.      
+**Rendiment:** Com que consisteix en un gran nombre de nodes connectats al que simplement actua com un pont amb el client el rendiment pot mantenir-se sempre en altes escales ja que és possible redistribuir si és necessari i processar grans càrregues de peticions en moments de saturació.     
+
+#### Desavantatges:     
+**Cost:** Evidentment per implementar aquest sistema cal tenir un gran nombre de servidors, que han de ser mantinguts independentment, amb diferents peces de programari distribuïdes entre ells.      
+**Manteniment:** A diferència d'un sistema centralitzat, aquest sistema distribuït implica que qualsevol falla es pot deure a qualsevol peça, igualment realitzar tasques de manteniment a la màquina broker, per exemple, pot implicar temps sense disponibilitat de servei.     
+
+
 
 
 

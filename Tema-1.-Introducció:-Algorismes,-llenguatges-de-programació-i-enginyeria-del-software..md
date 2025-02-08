@@ -636,7 +636,7 @@ En aquest patró se subdivideix l'estructura del programa en un nombre de capes 
 #### Patró master-slave      
 Aquest patró consisteix en dos grups, el primer és anomenat el mestre (màster) i l'altre el grup d'esclaus (slaves). Els esclaus realitzen la tasca proposada pel mestre, computen els resultats i els envien novament a aquest, qui els presenta, emmagatzema o processa. Això es fa així per tenir una part que autoritza i dirigeix ​​els càlculs necessaris i altres parts que el processen de manera agnòstica a aquestes decisions.     
 
-<image width="500" src="https://github.com/user-attachments/assets/aa01c289-ac96-4f57-8179-3ab176eea620"/>    
+<image width="400" src="https://github.com/user-attachments/assets/aa01c289-ac96-4f57-8179-3ab176eea620"/>    
 
 #### Avantatges    
 **Gestió centralitzada:** Aquest patró destaca per al disseny de tasques multitasca ja que permet dividir les tasques en diferents mòduls que poden ser executats de forma independent.     
@@ -654,7 +654,7 @@ Aquest famós patró, també conegut com a patró MVC, divideix una aplicació i
 - Controlador: Maneja l'entrada de l'usuari. Això es fa per separar les representacions internes de la informació de les maneres en què es presenta i s'accepta la informació de l'usuari. D'aquesta manera es desacoblen els components i permet una reutilització eficient del codi.     
 Aquest patró és molt popular en el desenvolupament d'aplicacions web, tant en el cas de la part del darrere (back-end) com la frontal (front-end), essent el patró base de molts frameworks coneguts com són el cas d'Angular i en algun llenguatge com Java amb el framework Spring.     
 
-<image width="500" src="https://github.com/user-attachments/assets/293d63ab-23b8-4348-8369-0d5229b21128"/>    
+<image width="400" src="https://github.com/user-attachments/assets/293d63ab-23b8-4348-8369-0d5229b21128"/>    
 
 #### Avantatges:    
 **Fàcil col·laboració:** En separar fortament responsabilitats és possible desenvolupar moltes noves característiques sense necessitat moltes vegades de tocar totes les peces implicades, de manera que la col·laboració entre diferents desenvolupadors s'amplifica notablement.     
@@ -668,7 +668,7 @@ Aquest patró és molt popular en el desenvolupament d'aplicacions web, tant en 
 
 Aquest patró s'utilitza per estructurar sistemes distribuïts amb components desacoblats. Aquests components poden interactuar entre si mitjançant la invocació de serveis remots de manera que publiciten les seves capacitats, sol·liciten un servei i un component, anomenat broker, s'encarrega de coordinar la comunicació entre els components. És per tant possible veure la seva similitud amb el patró master-slave.    
 
-![image](https://github.com/user-attachments/assets/74922f13-c728-4535-998c-0bbabd1fd0e4)
+<image width="300" src="https://github.com/user-attachments/assets/74922f13-c728-4535-998c-0bbabd1fd0e4"/>     
 
 #### Avantatges:     
 

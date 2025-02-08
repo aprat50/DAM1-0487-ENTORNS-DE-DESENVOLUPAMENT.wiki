@@ -1,6 +1,6 @@
 ## Continguts
 
-+ [Tema 1. Introducció: Algorismes, llenguatges de programació, enginyeria del software]()
++ [Tema 1. Introducció: Algorismes, llenguatges de programació, enginyeria del software](https://github.com/aprat50/DAM1-0487-ENTORNS-DE-DESENVOLUPAMENT/wiki/Tema-1.-Introducci%C3%B3:-Algorismes,-llenguatges-de-programaci%C3%B3-i-enginyeria-del-software.)
 + [Tema 2. Entorns de desenvolupament integrats. IDE]()
 + [Tema 3. Proves, depuració de codi i refactorització]()
 + [Tema 4. Control de versions]()

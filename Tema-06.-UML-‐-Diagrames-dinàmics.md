@@ -78,7 +78,69 @@ Diagrama d'estats resultant:
 >    
 > <image width="500" src="https://github.com/user-attachments/assets/0e57da88-fc0e-4f9e-80bb-6f47b17db8ec"/>     
 
-    
+#### Notació    
+
+La següent imatge mostra la notació utilitzada per a representar els diferents elements del diagrama de casos d'ús:    
+
+<image width="500" src="https://github.com/user-attachments/assets/1e8105f1-0697-41a1-8315-13f624f41b09"/>    
+
+#### Elements del diagrama de casos d'ús    
+
++ Actor:    
+És un tipus de rol que duu a terme una entitat externa al sistema (usuaris, dispositius de hardware, altres sistemes, etc) que interactua amb ell intercanviant senyals i dades. Un actor no té per què interactuar amb totes les entitats.     
+
++ Cas d’ús:   
+Representa una funcionalitat que ha de dur a terme l’aplicació.    
+
++ Relació:    
+Serveix per representar les comunicacions que tenen els diferents actors i cas d’ús. Els casos d’ús poden estar comunicats entre ells.    
+
+#### Tipus de relacions    
+
++ Associació:    
+Es produeix entre actors i casos d’ús per a indicar quines accions pot fer l’actor.    
+
++ De dependència:    
+Es produeixen entre casos d’ús per a representar que un cas d’ús concret utilitza o depèn d’un altre.    
+
+  + Inclusió:    
+  Un cas pot utilitzar-ne (incloure'n) un altre, permet extreure comportaments que són usuals des de més d'un cas d'ús.    
+
+  + Extensió:    
+  Quan un cas d’ús s’estén a un altre significa que el primer pot incloure part del comportament d’aquest que s’està estenent.  
+
+  + Generalització/especialització:    
+  Es dona quan un cas d'ús o actor és una forma especialitzada d'un altre d'existent.   
+
+   La generalització és el mateix tipus de relació vist des del punt de vista de les subclasses que tenen elements comuns i que permeten crear una superclasse que contindrà aquests elements comuns.   
+
+> Exemple: Gestió de préstecs de llibres des del punt de vista de l'usuari "bibliotecari"    
+>    
+> <image width="500" src="https://github.com/user-attachments/assets/be8df520-3b8c-4ebe-b848-ed348fcba2c7"/>    
+
+#### Identificació dels casos d´ús    
+
+Dit de forma estructurada, els passos a seguir per a la creació dels casos d'ús serien:   
+
+1. Identificar els usuaris del sistema.     
+2. Trobar tots els rols que juguen els usuaris i que són rellevants al sistema.    
+3. Per a cada rol, identificar totes les formes d'interactuar amb el sistema (objectius).   
+4. Crear un cas d'ús per a cada objectiu.   
+5. Estructurar els casos d'ús.   
+6. Revisar i validar amb l'usuari.   
+
+El primer de tot és **identificar tots els actors del sistema**.   
+Cal saber qui o què interactuarà amb el sistema per tal de poder-se **preguntar quin és el seu objectiu o intenció en interactuar amb el sistema**.     
+Un cop definits cal preguntar-se quins són els **objectius dels diferents actors dins del sistema** i trobar totes les formes d'interactuar que tenen amb el sistema. Cada forma d'interactuar correspon a un cas d'ús.   
+
+
+
+
+
+
+
+ 
+
 
 
 

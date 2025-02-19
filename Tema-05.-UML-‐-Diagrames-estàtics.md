@@ -12,4 +12,6 @@ Tenim dues classificacions de diagrames:
 
 UML va ser presentat l'any 1996 a l'OMG (Object Management Group), després dels esforços en conjunt de Ivar Jacobson, Grady Booch i James Rumbaugh, tres pioners del llenguatge de modelació. L'última versió és la 2.5.1.     
 
-[https://www.omg.org/spec/UML/About-UML/#documents]    
+[Unified Modeling Language 2.5.1](https://www.omg.org/spec/UML/About-UML/#documents)     
+
+    

@@ -71,7 +71,23 @@ Les operacions poden mostrar la seva visibilitat:
 >       
 > <img width="122" margin="50" src="https://github.com/user-attachments/assets/fdffcbd8-966c-492c-b772-c9aeda124ab8" />       
 
- 
+#### Associacions de la classe     
+
+Les classes es poden relacionar (associar-se) entre elles de diferents maneres:     
+
+1. **Relació d’herència o generalització:**        
+
++ L'herència és un dels conceptes fonamentals de la programació orientada a objectes.     
+
++ Una subclasse obté tots els atributs i operacions de la classe de qui hereta, i pot substituir/modificar alguna part de la mateixa (públic i protected), així com afegir més atributs i operacions.   
+
+> Exemple: Classe Forma. Subclasses Quadrat i Cercle.    
+>    
+> <image height="300" src="https://github.com/user-attachments/assets/e529b5e8-4fd3-4594-9e96-e430c068ca6f"/>     
+
+
+
+
 
 
 

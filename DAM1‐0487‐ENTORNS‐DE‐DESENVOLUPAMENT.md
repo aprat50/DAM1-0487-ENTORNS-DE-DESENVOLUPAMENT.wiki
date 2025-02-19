@@ -4,5 +4,5 @@
 + [Tema 2. Entorns de desenvolupament integrats. IDE]()
 + [Tema 3. Proves, depuració de codi i refactorització]()
 + [Tema 4. Control de versions]()
-+ [Tema 5. UML. Diagrames estàtics]()
++ [Tema 5. UML. Diagrames estàtics](https://github.com/aprat50/DAM1-0487-ENTORNS-DE-DESENVOLUPAMENT/wiki/Tema-05.-UML-%E2%80%90-Diagrames-est%C3%A0tics)
 + [Tema 6. UML. Diagrames dinàmics]()

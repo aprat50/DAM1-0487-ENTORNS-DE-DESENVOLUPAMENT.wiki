@@ -85,7 +85,108 @@ Les classes es poden relacionar (associar-se) entre elles de diferents maneres:
 >    
 > <image height="300" src="https://github.com/user-attachments/assets/e529b5e8-4fd3-4594-9e96-e430c068ca6f"/>     
 
+2. **Relació d'associació o associació:**     
 
++ Relació d’igual a igual entre classes.     
+
++ Es representen amb una línia contínua que connecta.     
+
++ Poden mostrar la **multiplicitat**, que és el nombre màxim d’enllaços possibles que es podran donar en una relació.          
+
+> Exemples:    
+>    
+> <img width="400" src="https://github.com/user-attachments/assets/2fa2b55e-7f6e-4462-86fb-1451ecc17d27" />     
+
+3. **Relació d'agregació:**     
+
++ Les dues classes que participen no tenen un estat d’igual, també s’anomena relació de tipus 'tot-part'.       
+
++ El temps de vida de l’objecte inclòs està condicionat pel temps de vida del que l’inclou. (L’objecte base utilitza a l’inclòs pel seu funcionament)      
+
++ Si desapareix l’objecte base no desapareixen els objectes inclosos que continuaran existint amb les seves funcionalitats pròpies.    
+
+> Exemples:    
+>    
+> <image width="600" src="https://github.com/user-attachments/assets/355a9ef2-e851-42dd-bd2c-29687b028534"/>    
+
+4. **Relació de composició:**     
+
++ Associacions que representen agregacions més fortes.     
+
++ Les parts no poden existir per si mateixes.     
+
++ Si desapareix l’objecte base també desapareixen els objectes inclosos.    
+
++ El temps de vida de l’objecte inclòs depèn del temps de vida de l’objecte base.     
+
+> Exemples:     
+>     
+> <image width="600" src="https://github.com/user-attachments/assets/ac23dac1-3cfa-4755-8111-58725f05a394"/>     
+
+> Exemple d'implementació d'un diagrama de classes senzill:  
+>      
+> Un magatzem que té comptes i clients.    
+> Els comptes depenen del magatzem de forma que quan es destrueix el magatzem aquests desapareixen.    
+> El magatzem necessita els clients per la seva funcionalitat, però si es destrueix el magatzem els clients continuen existint.   
+>   
+> <image height="250" src="https://github.com/user-attachments/assets/6d886698-c2a2-4b64-bede-98d565c86d0b"/>     
+
+5. **Relació de dependència:**     
+
++ Es tracta d'una relació semàntica. Suposem que un canvi a la classe A provoca un canvi a la classe B, llavors diem que la classe B depèn de la classe A.
++ En la majoria dels casos, les dependències es reflecteixen en els mètodes d'una classe que utilizen l'objecte de l'altre classe com a paràmetre.    
+
++ Una relació de dependència és una relació d'"ús". Un canvi en una cosa en particular pot afectar a d'altres coses que l'utilitzen, i utilitzem una dependència quan és necessari indicar que una cosa utilitza una altra. 
+
++ Es representa amb una fletxa discontínua.     
+
++ L’objecte del qual surt la fletxa es considera l’objecte dependent.      
+
++ L’objecte al qual arriba la fletxa es considera l’objecte independent.     
+
+> Exemple: La película depen de l'actor/actriu. Si no hi ha actor/actriu, la película no es pot fer.    
+>    
+> 
+> <image width="450" src="https://github.com/user-attachments/assets/c63eb2c0-ff78-4d7e-84de-ba1b13ec7568"/>     
+
+#### Classe associativa     
+
++ Quan l'associació té propietats o mètodes propis.     
++ Es representa una classe unida a la línia d’associació mitjançant una línia discontínua.     
+
+#### Interfície     
+
++ Una interfície conté la declaració de les operacions sense la seva implementació, que hauran de ser implementades per una classe o component.    
+
+> Exemple de classe associativa i interfície:    
+>    
+> <image width="550" src="https://github.com/user-attachments/assets/8f01afa5-50db-4367-8c7b-1fb7a09f0800"/>    
+
+#### Notació:   
+
+<image width="500" src="https://github.com/user-attachments/assets/1d2011ad-082b-47c1-980e-e6969a423245"/>    
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
 

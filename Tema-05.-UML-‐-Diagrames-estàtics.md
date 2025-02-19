@@ -211,12 +211,12 @@ El diagrama de classes UML representa les entitats i relacions d'una clínica ve
    - La classe `Factura` té una associació de 1 a * amb `ElementoFactura`.
 
 + Cardinalitat:
-- `Persona` té unacardinalitat de 1 a * amb `Animal`, el que significa que una persona (com a propietari) pot tenir múltiples animals, però cada animal té un únic propietari.
-- `Animal` té una cardinalitat de 1 a 1 amb `Histórico`, indicant que cada animal té un únic historial que l’acompanya.
-- `Histórico` té una cardinalitat de 1 a * amb `ElementoHistorico`, que mostra que un historial pot tenir múltiples elements històrics associats.
-- `Animal` està relacionat amb `Diagnóstico` amb una cardinalitat de * a 1, mostrant que múltiples diagnòstics poden estar associats a un animal al llarg del temps, però cada diagnòstic fa referència a un únic animal.
-- `Diagnóstico` té una cardinalitat de * a 1 amb `Personal`, significant que un nombre variable de diagnòstics pot ser realitzat per un únic membre del personal.
-- Finalment, `Factura` té una cardinalitat de 1 a * amb `ElementoFactura`, reflectint que cada factura pot incloure múltiples elements de factura.
+  - `Persona` té unacardinalitat de 1 a * amb `Animal`, el que significa que una persona (com a propietari) pot tenir múltiples animals, però cada animal té un únic propietari.
+  - `Animal` té una cardinalitat de 1 a 1 amb `Histórico`, indicant que cada animal té un únic historial que l’acompanya.
+  - `Histórico` té una cardinalitat de 1 a * amb `ElementoHistorico`, que mostra que un historial pot tenir múltiples elements històrics associats.
+  - `Animal` està relacionat amb `Diagnóstico` amb una cardinalitat de * a 1, mostrant que múltiples diagnòstics poden estar associats a un animal al llarg del temps, però cada diagnòstic fa referència a un únic animal.
+  - `Diagnóstico` té una cardinalitat de * a 1 amb `Personal`, significant que un nombre variable de diagnòstics pot ser realitzat per un únic membre del personal.
+  - `Factura` té una cardinalitat de 1 a * amb `ElementoFactura`, reflectint que cada factura pot incloure múltiples elements de factura.
 
 + Resum:
 El diagrama de classes UML d'una clínica veterinària il·lustra un sistema organitzat que vincula propietaris (Persones) amb els seus animals, així com l'enregistrament del diagnòstic i la facturació. Les relacions entre classes reflecteixen l'estructura del negoci, amb claretat sobre la jerarquia (generalització) i les interdependències (associació) necessàries per a un funcionament eficient de la clínica.

@@ -162,9 +162,67 @@ Les classes es poden relacionar (associar-se) entre elles de diferents maneres:
 >    
 > <image width="550" src="https://github.com/user-attachments/assets/8f01afa5-50db-4367-8c7b-1fb7a09f0800"/>    
 
-#### Notació:   
+#### Notació
 
-<image width="500" src="https://github.com/user-attachments/assets/1d2011ad-082b-47c1-980e-e6969a423245"/>    
+La imatge següent mostra de forma resumida la notació utilitzada en els diagrames de classes:   
+
+<image width="600" src="https://github.com/user-attachments/assets/1d2011ad-082b-47c1-980e-e6969a423245"/>    
+
+#### Exemple de Diagrama de classes
+
+<image witdh="600" src="https://github.com/user-attachments/assets/5e21ec2d-7367-41ce-b8dc-7191497b4d20"/>   
+
+El diagrama de classes UML representa les entitats i relacions d'una clínica veterinària. Aquest diagrama mostra diverses classes amb les seves respectives propietats, així com les associacions entre elles.
+
++ Classes:
+1. **Persona**: Compta amb les propietats `email`, `dirección` i `teléfono`.
+   - Subclasses:
+     - **Fisica**: Propiedad `DNI`.
+     - **Juridica**: Propiedad `CIF`.
+
+2. **Animal**: Compte amb les propietats `Tipo`, `Nombre` i `Edad`.
+
+3. **Histórico**: Compte amb la propietat `RefHistorico`.
+
+4. **ElementoHistorico**: No té propietats especificades.
+
+5. **Diagnóstico**: Compte amb les propietats `Fecha` i `Descripción`.
+
+6. **Personal**: Compte amb les propietats `Nombre`, `Apellidos` i `FechaContratacion`.
+   - Subclasses:
+     - **Veterinario**: No té propietats especificades.
+     - **Auxiliar**: No té propietats especificades.
+
+7. **Factura**: Compte amb la proprietat `RefFactura`.
+
+8. **ElementoFactura**: Compte amb les propietats `Elemento`, `Precio` i `Cantidad`.
+
+### Relacions UML:
+1. **Generalització/Inheritància**
+   - `Persona` és la classe pare de `Fisica` i `Juridica`.
+   - `Personal` és la classe pare de `Veterinario` i `Auxiliar`.
+
+2. **Associació**
+   - La classe `Persona` té una associació de 1 a * amb `Animal`.
+   - La classe `Animal` té una associació de 1 a 1 amb `Histórico`.
+   - La classe `Histórico` té una associació de 1 a * amb `ElementoHistorico`.
+   - La classe `Animal` té una associació de * a 1 amb `Diagnóstico`.
+   - La classe `Diagnóstico` té una associació de * a 1 amb `Personal`.
+   - La classe `Factura` té una associació de 1 a * amb `ElementoFactura`.
+
+### Cardinalitat:
+- `Persona` té unacardinalitat de 1 a * amb `Animal`, el que significa que una persona (com a propietari) pot tenir múltiples animals, però cada animal té un únic propietari.
+- `Animal` té una cardinalitat de 1 a 1 amb `Histórico`, indicant que cada animal té un únic historial que l’acompanya.
+- `Histórico` té una cardinalitat de 1 a * amb `ElementoHistorico`, que mostra que un historial pot tenir múltiples elements històrics associats.
+- `Animal` està relacionat amb `Diagnóstico` amb una cardinalitat de * a 1, mostrant que múltiples diagnòstics poden estar associats a un animal al llarg del temps, però cada diagnòstic fa referència a un únic animal.
+- `Diagnóstico` té una cardinalitat de * a 1 amb `Personal`, significant que un nombre variable de diagnòstics pot ser realitzat per un únic membre del personal.
+- Finalment, `Factura` té una cardinalitat de 1 a * amb `ElementoFactura`, reflectint que cada factura pot incloure múltiples elements de factura.
+
+### Resum:
+El diagrama de classes UML d'una clínica veterinària il·lustra un sistema organitzat que vincula propietaris (Persones) amb els seus animals, així com la registració del diagnòstic i la facturació. Les relacions entre classes reflecteixen l'estructura del negoci, amb clarors sobre la jerarquia (generalització) i les interdependències (associació) necessàries per a un funcionament eficient de la clínica.
+   
+
+
 
 
 

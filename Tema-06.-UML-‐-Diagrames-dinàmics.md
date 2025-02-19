@@ -133,6 +133,32 @@ El primer de tot és **identificar tots els actors del sistema**.
 Cal saber qui o què interactuarà amb el sistema per tal de poder-se **preguntar quin és el seu objectiu o intenció en interactuar amb el sistema**.     
 Un cop definits cal preguntar-se quins són els **objectius dels diferents actors dins del sistema** i trobar totes les formes d'interactuar que tenen amb el sistema. Cada forma d'interactuar correspon a un cas d'ús.   
 
+#### Representació dels casos d'ús.    
+
+A part dels diagrames utilitzarem també **Fitxes de casos d’ús**.    
+
+<image width="500" src="https://github.com/user-attachments/assets/fbd4ed1a-d8d2-4b5f-a5b6-4592dafd768e"/>    
+
+La fitxa de cas d'ús descriu de manera més detallada el cas d'ús.  
+
+Contindrà:   
+  + El nom del cas d'ús.     
+  + La versió i la data.     
+  + Una descripció informal del cas d'ús.     
+  + Els actors que interactuen.     
+  + Quan comença i quan acaba.     
+  + El comportament esperat dels actors i del sistema.     
+  + El flux principal d'esdeveniments i la seqüència de variacions possibles.     
+  + Excepcions que puguin passar.    
+
+> Exemple: Fitxa de casos d'ús de la gestió del préstec d'un exemplar d'un llibre.    
+>    
+> <image width="500" src="https://github.com/user-attachments/assets/d11292cd-6391-4f4c-9c28-f75fed862259"/>    
+
+
+
+
+
 
 
 

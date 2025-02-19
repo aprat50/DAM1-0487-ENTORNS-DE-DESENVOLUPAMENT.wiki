@@ -54,6 +54,32 @@ Diagrama d'estats resultant:
 
 <image width="650" src="https://github.com/user-attachments/assets/b149b6f3-ebc1-421d-a773-33a69928f876"/>     
 
+### Diagrama de casos d'ús     
+
++ És la representació gràfica més simple de les interaccions entre un usuari i un sistema.     
+
++ El punt de vista que es fa servir per elaborar els diagrames de casos d’ús és el punt de vista de l’usuari final.     
+
++ Un cas d’ús és una funcionalitat o un servei que ofereix el sistema a modelitzar als seus usuaris finals.    
+
++ Només es mostra el nombre d'usuaris, el seu tipus i la manera com interactua amb el sistema.    
+
+#### Característiques     
+
++ Diagrama simple.    
+
++ Mostra el disseny a un alt nivell.    
+
++ És un canal de comunicació entre totes les parts implicades.    
+
++ Aporta una visió general del sistema resultant.    
+
+> Exemple: Diagrama de casos d'ús d'una pàgina web tipus "Fòrum"     
+>    
+> <image width="500" src="https://github.com/user-attachments/assets/0e57da88-fc0e-4f9e-80bb-6f47b17db8ec"/>     
+
+    
+
 
 
 

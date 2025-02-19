@@ -184,14 +184,14 @@ El diagrama de classes UML representa les entitats i relacions d'una clínica ve
 
 3. **Histórico**: Compte amb la propietat `RefHistorico`.
 
-4. **ElementoHistorico**: No té propietats especificades.
+4. **ElementoHistorico**
 
 5. **Diagnóstico**: Compte amb les propietats `Fecha` i `Descripción`.
 
 6. **Personal**: Compte amb les propietats `Nombre`, `Apellidos` i `FechaContratacion`.
    - Subclasses:
-     - **Veterinario**: No té propietats especificades.
-     - **Auxiliar**: No té propietats especificades.
+     - **Veterinario**
+     - **Auxiliar**
 
 7. **Factura**: Compte amb la proprietat `RefFactura`.
 
@@ -219,7 +219,7 @@ El diagrama de classes UML representa les entitats i relacions d'una clínica ve
 - Finalment, `Factura` té una cardinalitat de 1 a * amb `ElementoFactura`, reflectint que cada factura pot incloure múltiples elements de factura.
 
 ### Resum:
-El diagrama de classes UML d'una clínica veterinària il·lustra un sistema organitzat que vincula propietaris (Persones) amb els seus animals, així com la registració del diagnòstic i la facturació. Les relacions entre classes reflecteixen l'estructura del negoci, amb clarors sobre la jerarquia (generalització) i les interdependències (associació) necessàries per a un funcionament eficient de la clínica.
+El diagrama de classes UML d'una clínica veterinària il·lustra un sistema organitzat que vincula propietaris (Persones) amb els seus animals, així com l'enregistrament del diagnòstic i la facturació. Les relacions entre classes reflecteixen l'estructura del negoci, amb claretat sobre la jerarquia (generalització) i les interdependències (associació) necessàries per a un funcionament eficient de la clínica.
    
 
 

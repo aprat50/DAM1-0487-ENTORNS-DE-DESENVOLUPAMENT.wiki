@@ -166,7 +166,7 @@ Les classes es poden relacionar (associar-se) entre elles de diferents maneres:
 
 La imatge següent mostra de forma resumida la notació utilitzada en els diagrames de classes:   
 
-<image width="600" src="https://github.com/user-attachments/assets/1d2011ad-082b-47c1-980e-e6969a423245"/>    
+<image width="600" src="https://github.com/user-attachments/assets/1d2011ad-082b-47c1-980e-e6969a423245"/>     
 
 #### Exemple de Diagrama de classes
 

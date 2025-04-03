@@ -107,7 +107,9 @@ Es produeixen entre casos d’ús per a representar que un cas d’ús concret u
   Un cas pot utilitzar-ne (incloure'n) un altre, permet extreure comportaments que són usuals des de més d'un cas d'ús.    
 
   + Extensió:    
-  Quan un cas d’ús s’estén a un altre significa que el primer pot incloure part del comportament d’aquest que s’està estenent.  
+  Quan un cas d’ús s’estén a un altre significa que el primer pot incloure part del comportament d’aquest que s’està estenent.        
+
+  + [Quan utilitzar "include" o "extend"](https://www.abiztar.com.mx/articulos/casos-a-incluir-casos-a-extender.html)      
 
   + Generalització/especialització:    
   Es dona quan un cas d'ús o actor és una forma especialitzada d'un altre d'existent.   
@@ -118,7 +120,7 @@ Es produeixen entre casos d’ús per a representar que un cas d’ús concret u
 >    
 > <image width="500" src="https://github.com/user-attachments/assets/be8df520-3b8c-4ebe-b848-ed348fcba2c7"/>    
 
-#### Identificació dels casos d´ús    
+#### Identificació dels casos d'ús    
 
 Dit de forma estructurada, els passos a seguir per a la creació dels casos d'ús serien:   
 

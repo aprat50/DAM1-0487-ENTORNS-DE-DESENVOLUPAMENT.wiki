@@ -158,19 +158,19 @@ Les proves d'integració poden ser:
 
 Sovint utilitzem *stubs* parts de codi que 'simulen' les parts de baix nivell.    
 
-> Exemple
-> BEGIN 
-> Temperature = ThermometerRead(Outside) 
-> IF Temperature > 40 THEN 
->    PRINT "It's HOT!" 
-> END IF 
-> END
->    
-> BEGIN ThermometerRead(Source insideOrOutside) 
->     RETURN 28 
-> END ThermometerReadv     
+> Exemple    
+> BEGIN     
+> Temperature = ThermometerRead(Outside)       
+> IF Temperature > 40 THEN    
+>    PRINT "It's HOT!"     
+> END IF     
+> END    
+>       
+> BEGIN ThermometerRead(Source insideOrOutside)       
+>     RETURN 28     
+> END ThermometerReadv          
 
-(imatge proves integració)
+<image src="https://github.com/user-attachments/assets/db6c5479-ebe6-4e0c-bfc9-51cd84ff480a" width="400"/>     
 
 #### PROVES D'ACCEPTACIÓ     
 
@@ -178,24 +178,21 @@ Són proves que tenen com a objectiu comprovar el rendiment i la integritat de l
 Es tracta de simular l’entorn d’explotació de  l’aplicació. L’objectiu de la prova d’acceptació és obtenir l’aprovació del client sobre la qualitat de 
 funcionament del sistema  desenvolupat i provat.
 En classifiquen en:    
-  - Alfa: Consisteixen a convidar	el client que vingui a l’entorn de desenvolupament a provar el sistema. Es treballa en un entorn controlat i el client 
+  - Alfa: Consisteixen a convidar el client que vingui a l’entorn de desenvolupament a provar el sistema. Es treballa en un entorn controlat i el client 
 sempre té un expert a mà per ajudar-lo a usar el sistema i per analitzar els resultats.     
     
-  - Beta: Es fan després de les proves alfa i es desenvolupen en l’entorn del client, un entorn que és fora de control per al desenvolupador i l’equip de treball. 
-El client es queda tot sol amb el producte i es tracta de trobar els errors, dels quals informarà el desenvolupador.      
+  - Beta: Es fan després de les proves alfa i es desenvolupen en l’entorn del client, un entorn que és fora de control per al desenvolupador i l’equip de treball. El client es queda tot sol amb el producte i es tracta de trobar els errors, dels quals informarà el desenvolupador.           
 
 #### PROVES DE SISTEMA I SEGURETAT     
 
 Serveixen per validar l’aplicació una vegada aquesta hagi estat integrada en el seu entorn de treball. En aquest tipus de proves podem trobar diferents subtipus:    
 
-- **Proves de rendiment**: Valoraran els temps de resposta de la nova aplicació, l’espai que ocuparà en disc, el flux de dades que generarà.     
-- **Proves de resistència**: Valoraran la resistència de l’aplicació per a determinades situacions del sistema.      
-- **Proves de robustesa**: Valoraran la capacitat de l’aplicació per suportar diverses entrades no correctes.        
+- **Proves de rendiment**: Valoraran els temps de resposta de la nova aplicació, l’espai que ocuparà en disc, el flux de dades que generarà. *Per exemple, es pot probar un programa per identificar si compleix amb la quantitat de peticions concurrents que s'estableix des de l'inici.*
+- **Proves de resistència**: Valoraran la resistència de l’aplicació per a determinades situacions del sistema. En aquests tipus de proves s'envien peticions a un sistema cada certs intèrvals de temps. *Pensant en una ciutat com un sistema imaginem que els automòbils són peticions i en certes hores del dia (les hores pic) el sistema té una quantitat de peticions, però en altres horaris imaginem que les peticions disminueixen. La ciutat segueix funcinant després d'aquests intèrvals? Pensa ara això mateix però en software.*   
+- **Proves de robustesa**: Valoraran la capacitat de l’aplicació per suportar diverses entrades no correctes. *En aquest tipus de proves es solen enviar més peticions de les que el software podria atendre normalment per saber el comportament de l'aplicació.*        
 - **Proves de seguretat**: Ajudaran a determinar els nivells de permisos dels usuaris, les operacions que podran dur a terme i les d’accés al sistema i a les dades.      
-- **Proves d’usabilitat**: Determinaran la qualitat de l’experiència d’un usuari en la manera d’interactuar amb el sistema.     
+- **Proves d’usabilitat**: Determinaran la qualitat de l’experiència d’un usuari en la manera d’interactuar amb el sistema.           
 - **Proves d’instal·lació**: Indicaran les operacions d’arrencada i d’actualització dels programaris.      
-
-(CERCAR EXEMPLES DE LES ANTERIORS)
 
 #### PROVES DE VALIDACIÓ I REGRESSIÓ      
  
@@ -215,7 +212,7 @@ Les **proves de regressió** cerquen detectar possibles nous errors o problemes 
       2.2.1 Un defecte de programari.     
       2.2.2 Un defecte del disseny de les proves.     
 
-(IMATGE DIAGRAMA EXECUCIÓ PROVES)
+<image src="https://github.com/user-attachments/assets/9edb8f25-01b0-45b2-9623-db598486f94f" width="450"/>      
 
 ### FINALITZACIÓ: AVALUACIÓ I ANÀLISI D'ERRORS     
 

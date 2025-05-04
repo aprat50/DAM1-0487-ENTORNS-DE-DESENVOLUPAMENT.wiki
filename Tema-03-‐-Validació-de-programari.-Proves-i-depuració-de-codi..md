@@ -10,7 +10,7 @@ la confiança per part dels usuaris, i pot afectar a oportunitats futures.
 
 ### EL FACTOR HUMÀ EN EL DESENVOLUPAMENT DE PROGRAMARI    
 
-L’equip	de treball d’un projecte informàtic	pot	cometre errades. Les errades es	podran donar a qualsevol de	les	fases del projecte (anàlisi, disseny, codificació …).     
+L’equip	de treball d’un projecte informàtic pot cometre errades. Les errades es	podran donar a qualsevol de les fases del projecte (anàlisi, disseny, codificació …).     
 Algunes d’aquestes errades seran més determinants que d’altres i tindran més o menys implicacions en el desenvolupament futur del projecte.    
 Un error no detectat a l’inici del desenvolupament d’un projecte pot arribar a necessitar cinquanta vegades més esforços per ser solucionat que si és detectat a temps. 
 En un projecte de desenvolupament de programari està estipulat que es dedica entre um 30% i un 50% del cost de tot el projecte a la fase de proves.      
@@ -22,7 +22,7 @@ En un projecte de desenvolupament de programari està estipulat que es dedica en
       
 - Les proves s'han de realitzar durant les diferents etapes del model iteratiu i incremental.     
 
-(imatge del model incremental)
+<image src="https://github.com/user-attachments/assets/714f9b5c-d026-4892-80df-56c90b593d22" width=600/>
 
 ### PLANIFICACIÓ DE LES PROVES    
 
@@ -54,7 +54,7 @@ En un projecte de desenvolupament de programari està estipulat que es dedica en
   
   - **Calendari del pla de proves**: S’hi descriu també les tasques a realitzar, dependències, responsables, dates d’actuació, durada, fites del pla de proves. És habitual elaborar un Diagrama de Gantt.     
   
-(Imatge esquema pla de proves)
+<image src="https://github.com/user-attachments/assets/f3561fe0-0dcf-4053-97d2-3bef28714022" width=450/>
 
 ### TIPUS DE PROVES     
 
@@ -66,7 +66,7 @@ Durant la fase de desenvolupament i posada en producció d'una aplicació es far
   - Proves de sistema
   - Proves de validació
 
-(imatge tipus de proves)
+<image src="https://github.com/user-attachments/assets/3b6ad8ab-6cd2-421e-a215-db3ae1b4b17d" width="400"/>
 
 #### PROVES UNITÀRIES     
 
@@ -76,7 +76,7 @@ Durant la fase de desenvolupament i posada en producció d'una aplicació es far
 - Tenen com a objectiu la detecció d’errors en les dades, en els algorismes i en la lògica d’aquests.      
 - Les proves unitàries es podran dur a terme segons	un enfocament estructural (proves de capsa blanca) o segons un enfocament funcional (proves de capsa negra).  
 
-(IMATGE CAIXA BLANCA / CAIXA NEGRA)         
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bab47425-f005-4ac6-9a0e-9643c85f786f"/>       
 
 #### PROVES UNITÀRIES DE CAPSA BLANCA     
 
@@ -88,7 +88,7 @@ Es poden fer les següents proves:
 - Condicions -> Dissenyar una cas de prova per a cadascuna de les condicions del programa que s’avaluen a cert/fals.     
 - Bucles -> Dissenyar els casos de prova de manera que s’intenti executar un bucle en diferents situacions límit.      
 
-(imatge notació caixa blanca )   
+<image src="https://github.com/user-attachments/assets/280df212-524b-4596-97f2-edba90b9c736" width=450/> 
 
 Passes per la prova del camí simple:     
 
@@ -106,8 +106,8 @@ COMPLEXITAT CICLOMÀTICA:
 					N: Nombre de nodes      
 
 > Exemple       
-> (imatge codi)
-> (imatge flux) 
+> <img width="400" alt="image" src="https://github.com/user-attachments/assets/63631aa3-9b0a-472e-99a5-9673ceb9653d" />
+> <image src="https://github.com/user-attachments/assets/31302068-ece4-472a-9da2-09ec947df543" width=300/>     
 > Camins: CC= 8 branques - 7 nodes + 2 = 3     
 >   
 > Així, els  tres recorreguts que s’haurien de  tenir en compte són:           
@@ -120,7 +120,7 @@ Si es preparen casos de prova que originin l’execució de tots els camins es p
 
 Relació entre la **Complexitat ciclomàtica** i risc:     
 
-(imatge quadre cc i risc)
+<image src="https://github.com/user-attachments/assets/f29ef8cf-f191-4b2b-80aa-f0427f14a530" width="500"/>
 
 #### PROVES UNITÀRIES DE CAPSA NEGRA    
 
@@ -128,11 +128,11 @@ Les proves de caixa negra es centren en validar els requisits funcionals sense f
 
 Cal identificar les condicions, restriccions i continguts de les entrades i les sortides de les funcions a avaluar.     
 
-(imatge capsa negra)    
+<img width="433" alt="image" src="https://github.com/user-attachments/assets/040ad768-90b7-4e62-8b16-f953c5cdc57c" />     
 
 > Exemple:    
-> Funció que retorna el mes a partir d’un valor numèric:
-> (imatge funció)   
+> Funció que retorna el mes a partir d’un valor numèric:     
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/d34e3310-11e8-42f3-b8e1-71e86e3b5cb4" />         
 > Cal seleccionar alguns valors que siguin representatius per a fer les proves:        
 > ..., -2, -1, 0 Valors invàlids   
 > 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12  Valors vàlids    
@@ -146,7 +146,7 @@ Si una entrada requereix un valor concret, apareixen 3 classes d'equivalència: 
 Si una entrada requereix un valor d'entre els d'un conjunt, apareixen 2 classes d'equivalència: en el conjunto o fora d'ell.     
 Si una entrada es booleana, hi ha 2 classes d'equivalència: si o no.     
 
-(imatge tècnica de partició d'equivalència)    
+<image src="https://github.com/user-attachments/assets/a35fdd07-2033-44ab-9e29-0c83a9cde9fd" width="400"/>        
 
 #### PROVES D'INTEGRACIÓ      
 

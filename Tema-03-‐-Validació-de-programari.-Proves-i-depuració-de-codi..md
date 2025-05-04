@@ -231,6 +231,42 @@ L’informe haurà de donar resposta a:
   - Errors que han arribat fins als usuaris finals.    
   - Nombre de casos de prova erronis detectats.    
 
+## DEPURACIÓ DE CODI     
+
+### DEPURACIÓ DE CODI FONT     
+
+Podriem dir que en una aplicació informàtica podem trobar-nos dos tipus d'errors en el codi:     
+- Errors de compilació: Són fàcils de detectar gràcies a les eines que ens proporciona l'IDE.       
+- Errors lògics: Són errors que superen la fase de compilació i es produeixen en temps d'execució, són els anomenats 'bugs'. Són difícils de detectar.    
+
+La depuració de codi consisteix en executar el codi font pas a pas, observant els estats intermedis de les variables i les dades implicades per facilitar la correcció d’errors.     
+
+Els procediments vinculats a la depuració del codi font són:     
+- Identificar la casuística per poder reproduir l’error.     
+- Diagnosticar el problema.    
+- Solucionar l’error atacant el problema.      
+- Verificar la correcció de l’error i verificar que no s’han introduït nous errors a la resta del programari.     
+
+<mark>COMPTE!</mark> *Modificar el codi per solucionar un problema pot generar un altre error que hi estigui relacionat o que no tingui res a veure. --> Caldrà tornar a confirmar la correcta execució del codi una vegada finalitzada la correcció.*    
+
+### EINES DE DEPURACIÓ DE CODI    
+
+En la majoria d'IDE per iniciar la depuració de codi s'haurà d'executar el codi en mode 'Debug'. La majoria d'IDE ens proporcionen les següents funcionalitats:    
+
+- Iniciar el procés de depuració.    
+- Finalitzar el procés de depuració.    
+- Reiniciar el procés de depuració.  
+- Iniciar pas a pas (Step into), cada instrucció entrant en el codi dels mètodes o funcions.    
+- Iniciar pas a pas (Step over), cada instrucció sense entrar en el codi dels mètodes o funcions.    
+- Continuar l'execució de codi (Run to exit) a partir de la línia seleccionada.     
+- Marcar següent instrucció. Indica quina serà la següent instrucció que s'executarà, permet saltar-se instruccions.          
+- Inspecció ràpida. Mostra el valor de la variable seleccionada en una finestra flotant o un 'toast'.     
+- Punt d'interrupció. Permet marcar sentències amb un punt d'interrupció, és a dir, el codi s'aturarà en arribar a aquest punt.    
+- Eliminar punts d'interrupció. Permet eliminar tots els punts d'interrupció que el programador ha introduït al codi.     
+- Finestra d'inspecció. Permet afegir variables i veure els seus valors en temps d'execució de codi, normalment mentre es depura pas a pas.    
+- Finestra resultat. Molts IDE permeten enviar missatges de depuració a una finestra de sortida, aquests missatges poden ser visualitzats en temps d'execució o en finalitzar aquesta.   
+- 
+   
 
 
 

@@ -265,7 +265,10 @@ En la majoria d'IDE per iniciar la depuració de codi s'haurà d'executar el cod
 - Eliminar punts d'interrupció. Permet eliminar tots els punts d'interrupció que el programador ha introduït al codi.     
 - Finestra d'inspecció. Permet afegir variables i veure els seus valors en temps d'execució de codi, normalment mentre es depura pas a pas.    
 - Finestra resultat. Molts IDE permeten enviar missatges de depuració a una finestra de sortida, aquests missatges poden ser visualitzats en temps d'execució o en finalitzar aquesta.   
-- 
+- Finestra immediat. Alguns IDE proporcionen aquesta funcionalitat, que permet executar algún mètode o funció de forma immediata, per provar-la de forma aïllada.   
+
+Cal veure cada Entorn Integrat de Desenvolupament (IDE) quines eines proporciona per a la depuració de codi.    
+
    
 
 

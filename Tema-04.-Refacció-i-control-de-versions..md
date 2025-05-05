@@ -35,7 +35,33 @@ Aquests models d'IA analitzen patrons en el codi per comprendre com s'estructure
 Dues de les eines més importants respecte a la generació de codi o assistents de codi són:
 
 - [Github Copilot](https://github.com/features/copilot)       
-- TabNine.
+- [TabNine](https://www.tabnine.com/)     
+
+Totes dues eines proporcionen les següents funcions:     
+
+- Autocompletat intel·ligent.      
+- Suggeriments de codi.      
+- Suggeriments de documentació.    
+- Suport multiplataforma. Disponibles mitjançant extensions per varis IDE.
+- Compatibilitat amb múltiples llenguatges. Són compatibles amb una alta gamma de llenguatges de programació.    
+- Aprenentatge continu. 
+- Github Copilot a més, com a eina pròpia de Github, s'integra amb aquest sistema de control de versions.     
+
+Exemple, chatbot en linea dins del propi editor de Visual Studio Code.     
+
+<image src="https://github.com/user-attachments/assets/3db1f8e1-c61e-49f5-9a56-bbb949d67d16" width="650"/>    
+
+Exemple, codi explicat per Github Copilot en Visual Studio Code. (opció Explain)     
+
+<image src="https://github.com/user-attachments/assets/4c97e47f-b292-4ede-9a35-e2368060465c" width="500"/>     
+
+Exemple, codi 'arreglat' per Github Copilot en Visual Studio Code. (opció Fix)        
+
+<image src="https://github.com/user-attachments/assets/508971a9-7166-4f9e-bff4-78ecae376f86" width="650"/>      
+
+
+
+
 
 
      

@@ -1,9 +1,17 @@
 ## OPTIMITZACIÓ DE PROGRAMARI            
 ### REFACCIÓ DE CODI      
 
-La refacció permet al programador realitzar canvis en el codi sense modificar el comportament de l'aplicació.      
+La refacció permet al programador realitzar canvis en el codi sense modificar el comportament de l'aplicació.   
+S'empra per crear un codi més clar i senzill, facilitant la posterior lectura o revisió d'un programa. Es podria entendre com el manteniment del codi, per facilitar la seva comprensió, però sense afegir ni eliminar funcionalitats.      
+Refactoritzar codi consisteix a crear un codi més net.    
+La refacció ha de ser un pas aïllat en el disseny d'un programa. Hem d’evitar introduir errors de codi en reescriure o modificar algunes parts d'aquest. Si després de refactoritzar hem alterat el funcionament del codi, hem comès errors en refactoritzar. 
+Es refactoritza per a:     
+– Netejar el codi, millorant la consistència i la claredat.    
+– Manteniment del codi, sense corregir errors ni afegir funcionalitats.     
+– Eliminar el codi "mort", i modularitzar.     
+– Facilitar el futur manteniment i modificació del codi.      
 
-Exemples:    
+Alguns dels mètodes de refacció més comuns serien:         
 
 - Canviar el nom d’un atribut, mètode, classe, etc.     
 - Moure una classe, mètode, etc.    
@@ -11,6 +19,9 @@ Exemples:
 - Convertir una variable local en un camp.    
 - Extreure una interfície.    
 - Extreure el mètode.    
+- Canviar la signatura d'un mètode o funció (canviar el nom o el nombre de paràmetres que rep).     
+- Inline code. Ens permet ajustar una referència a una variable o mètode en una sola línia de codi. (ajunta declaració, inicialització i crida).     
+
 
 En efectuar una operació de refacció s’actualitzen totes les referències de manera que no hi ha cap conflicte.           
 

@@ -58,7 +58,7 @@ Totes dues eines proporcionen les següents funcions:
 - Aprenentatge continu. 
 - Github Copilot a més, com a eina pròpia de Github, s'integra amb aquest sistema de control de versions.     
 
-Exemple, chatbot en linea dins del propi editor de Visual Studio Code.     
+Exemple, chatbot en línia dins del mateix editor de Visual Studio Code.     
 
 <image src="https://github.com/user-attachments/assets/3db1f8e1-c61e-49f5-9a56-bbb949d67d16" width="650"/>    
 
@@ -72,12 +72,72 @@ Exemple, codi 'arreglat' per Github Copilot en Visual Studio Code. (opció Fix)
 
 ### CONTROL DE VERSIONS         
 
+Les eines de control de versions permeten mantenir un registre dels canvis de documents al llarg del temps.    
+Pot ser un registre de canvis i qui els ha fet.     
+
+En guardar un registre de versions permet tornar a versions anteriors.      
+1. Permeten desfer errors     
+2. Detectar en quin moment es van introduir     
+3. Tornar a una versió per replantejar el projecte    
+
+Els programes de control de versions estan pensats per treballar amb fitxers de codi (text). En aquests fitxers és senzill detectar els canvis respecte
+versions anteriors. Així poden guardar un registre de canvis, no de fitxers.     
+
+Els programes de control de versions són imprescindibles per projectes complexos en què intervenen diversos desenvolupadors, l'estructura del projecte és complexa, es fan canvis constants. Així i tot, és recomanable per a qualsevol mena de projecte.     
+
+### REPOSITORI    
+
+En els programes de control de versions el **repositori** és el "magatzem" on es desen els conjunts de canvis. Generalment és una carpeta amb informació dels fitxers i dels canvis.    
+Cada cop que s’afegeixen canvis al codi es guarden al repositori i s’identifiquen amb un codi. Permet recuperar una versió concreta a partir del codi de versió.      
+
+Existeixen tres tipus de repositoris:        
+
+- **Repositoris locals**: Estan en una carpeta en el mateix ordinador on hi ha el codi.   
+- **Repositoris remots**: Estan en una carpeta d’un servidor.    
+- **Repositoris distribuïts**: Hi ha diversos repositoris relacionats.    
+
+<image src="https://github.com/user-attachments/assets/24a41bb9-e073-44c4-a263-2c734df9e0d0" width="300"/>     
+
+Existeixen dues arquitectures en els sistemes de control de versions:     
+
+- Sistemes de control de versions centralitzats.     
+- Sistemes de control de versions distribuïts.     
+
+<image src="https://github.com/user-attachments/assets/7a94cceb-c148-4dfd-8d4b-105f232f39d0" width="500"/>      
+
+#### SISTEMES DE CONTROL DE VERSIONS CENTRALITZATS (CVCS)
+
+En un sistema de control de versions centralitzat un servidor actua com el repositori centralitzat principal que emmagatzema totes les versions de codi. En utilitzar el control de font centralitzat, cada usuari realitza les confirmacions directament a la branca principal, és un sistema que sol funcionar bé per equips petits, perquè els membres de l'equip tenen la capacitat de comunicar-se ràpidament perquè no hi hagi dos desenvolupadors que vulguin treballar amb la mateixa peça de codi simultàniament.    
+En tractar-se d'un model client-servidor, un flux de treball centralitzat permet bloquejar arxius, de manera que qualsevol part del codi que s'estigui comprovant en aquell moment no serà accessible pels altres, això garanteix que només un desenvolupador pugui contribuir al codi a la vegada. Els membres de l'equip utilitzen branques per contribuir al repositori central, i el servidor desbloquejarà els arxius després de les fusions.     
+
+Alguns exemples són:    
+
+* Concurrent Versions System (CVS)    
+* Perforce     
+* Subversion (SVN)    
+* Microsoft Team Fundation Server (TFS), ara anomenat Azure DevOps Server.    
+
+<image src="https://github.com/user-attachments/assets/3e24a48c-734a-459c-bd71-6c733bc5443e" width="400"/>    
+
+#### SISTEMES DE CONTROL DE VERSIONS DISTRIBUÏTS (DVCS)     
+
+Un sistema de control de versions distribuït (DVCS) porta una còpia local del repositori complert a la computadora de cada membre de l'equip, perquè puguin confirmar, ramificar i fusionar de forma local. El servidor no necessita emmagatzemar un arxiu físic per cada branca, només necessita les diferències entre cada confirmació.
+Els sistemes de gestió de codi font distribuïts, reflecteixen el repositori i tot el seu historial com una còpia local en discs durs individuals.   
+
+Alguns exemples són:    
+* Git     
+* Mercurial    
+* Bazaar     
+
+<image src="https://github.com/user-attachments/assets/c3a677c5-2a8d-42a8-9bbc-0e2b6e7a1ad9" width="500" />    
+
+### TRONC I BRANQUES    
+
+El tronc és on es pugen les revisions.   
+
+<image src="https://github.com/user-attachments/assets/168ffa64-7132-4048-9b56-3f3c5165c6cc" width="500"/>    
 
 
-
-
-
-     
 
 
 

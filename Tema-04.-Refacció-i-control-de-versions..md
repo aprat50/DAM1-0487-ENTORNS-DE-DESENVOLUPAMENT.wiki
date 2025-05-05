@@ -59,6 +59,8 @@ Exemple, codi 'arreglat' per Github Copilot en Visual Studio Code. (opció Fix)
 
 <image src="https://github.com/user-attachments/assets/508971a9-7166-4f9e-bff4-78ecae376f86" width="650"/>      
 
+### CONTROL DE VERSIONS         
+
 
 
 

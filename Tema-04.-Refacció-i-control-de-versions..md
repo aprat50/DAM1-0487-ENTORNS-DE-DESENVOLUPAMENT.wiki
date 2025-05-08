@@ -135,11 +135,45 @@ Alguns exemples són:
 
 El tronc és on es pugen les revisions.   
 
-<image src="https://github.com/user-attachments/assets/168ffa64-7132-4048-9b56-3f3c5165c6cc" width="500"/>    
+<image src="https://github.com/user-attachments/assets/168ffa64-7132-4048-9b56-3f3c5165c6cc" width="500"/>     
 
+Els gestors de versions permeten crear branques que són canvis que es guarden a part del tronc. Aquestes branques permeten mantenir diferents fils de  programació.     
 
+<image src="https://github.com/user-attachments/assets/751a0cc8-0e5b-4dfb-9f82-39b7c741a4e5" width="500"/>     
 
+### TERMINOLOGIA      
 
+- **Repositori (repository o depot)**: fa referència al lloc on es guarden els fitxers actuals i l’històric de canvis.     
 
- 
+- **Branca (branch)**: és una bifurcació del tronc o branca mestra  de l’aplicació que conté una versió independent de l’aplicació i a la qual poden aplicar-se canvis sense que afectin ni el tronc ni altres branques.        
+
+- **Còpia de treball (working copy)**: fa referència a la còpia local  dels fitxers que s’han copiat del repositori, que és sobre la  qual es fan els canvis (és a dir, s’hi treballa, d’aquí el nom)  abans d’afegir aquests canvis al repositori.      
+
+- **Bifurcació (fork)**: consisteix a crear un nou repositori a partir d’un altre. Aquest nou repositori, al contrari que en el cas de la clonació, no està lligat al repositori original i es tracta com un  repositori diferent.        
+
+- **Clonar (clone)**: consisteix a crear un nou repositori que és una còpia idèntica d’un altre, ja que conté les mateixes revisions.       
+
+- **Pujar (commit o check in)**: és afegir els canvis locals al  repositori. Cal destacar que no els envia al servidor; els canvis  queden emmagatzemats al repositori local que s’ha de sincronitzar.      
+   
+- **Baixar (check out)**: és copiar a l’àrea de treball local una versió des d’un repositori local, un repositori remot o una branca diferent.      
+
+- **Pull o fetch**: és l’acció que copia els canvis d’un repositori (habitualment remot) en el repositori local. Aquesta acció pot provocar conflictes.      
+
+- **Push**: són accions utilitzades per afegir els canvis del repositori local a un altre repositori (habitualment remot).  Aquesta acció pot provocar conflictes.      
+
+- **Canvi (change o diff)**: representa una modificació concreta d’un document sota el control de versions.       
+
+- **Sincronització (update o sync)**: és l’acció de combinar els canvis fets al repositori amb la còpia de treball local.       
+
+- **Conflicte (conflict)**: es produeix quan s’intenten afegir canvis a un fitxer que ha estat modificat prèviament per un altre usuari. Abans de poder combinar els canvis amb el repositori s’haurà de resoldre el conflicte.      
+
+- **Bloqueig (lock)**: alguns sistemes de control de versions en lloc d’utilitzar el sistema de fusions el que fan és bloquejar els fitxers en ús, de manera que només pot haver-hi un sol usuari modificant un fien un moment donat.      
+
+- **Fusionar (merge o integration)**: és l’acció que es produeix quan es volen combinar els canvis d’una branca amb una altra. Pot generar comflictes.	  
+
+- **Versió (version o revision)**: és el conjunt de canvis en un  moment concret del temps. Es crea una versió cada vegada  que s’afegeixen canvis a un repositori.     
+
+- **Etiqueta (tag, label o baseline)**: permet afegir una etiqueta a  una pujada per poder identificar aquesta pujada concreta.      
+
+- **Tornar a la versió anterior (revert)**: descarta tots els canvis produïts a la còpia de treball des de l’última pujada al repositori local.       
 

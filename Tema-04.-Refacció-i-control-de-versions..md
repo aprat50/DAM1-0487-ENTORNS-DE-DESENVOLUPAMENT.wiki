@@ -25,7 +25,7 @@ Alguns dels mètodes de refacció més comuns serien:
 
 En efectuar una operació de refacció s’actualitzen totes les referències de manera que no hi ha cap conflicte.           
 
-La majoria d'IDE porten integrades eines de refracció. Per exemple, Visual Studio, Visual Studio Code, l'Eclipse o Netbeans. 
+La majoria d'IDE porten integrades eines de refacció. Per exemple, Visual Studio, Visual Studio Code, l'Eclipse o Netbeans. 
 Exemple en el Visual Studio:           
 
 <image src="https://github.com/user-attachments/assets/9203b779-93ae-4b6e-ae24-7823dd2f9ee1" width="600"/>      

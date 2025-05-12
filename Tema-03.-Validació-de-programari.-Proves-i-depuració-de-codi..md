@@ -143,7 +143,7 @@ Representa un conjunt de valors vàlids i no vàlids.
 
 Si un paràmetre d'entrada ha d'estar comprès en un cert rang, apareixen 3 classes d'equivalència: por sota, en i por sobre del rang.           
 Si una entrada requereix un valor concret, apareixen 3 classes d'equivalència: por sota, igual i por sobre del valor concret.     
-Si una entrada requereix un valor d'entre els d'un conjunt, apareixen 2 classes d'equivalència: en el conjunto o fora d'ell.     
+Si una entrada requereix un valor d'entre els d'un conjunt, apareixen 2 classes d'equivalència: en el conjunt o fora d'ell.     
 Si una entrada es booleana, hi ha 2 classes d'equivalència: si o no.     
 
 <image src="https://github.com/user-attachments/assets/a35fdd07-2033-44ab-9e29-0c83a9cde9fd" width="400"/>        

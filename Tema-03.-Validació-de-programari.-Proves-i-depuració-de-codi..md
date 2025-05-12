@@ -203,12 +203,12 @@ Les **proves de regressió** cerquen detectar possibles nous errors o problemes 
 ### EXECUCIÓ DE LES PROVES    
 
 1 Execució de les proves.    
-2 Comprovar si s’ha produït algun error en l’execució de les proves.     
+2 Comprovar si s’ha produït algun error en l’execució de les proves.           
   2.1 Si no hi ha hagut cap error:      
       2.1.1 Es verifica la finalització de les proves.    
-      2.1.2 Es valida si calen proves addicionals.
-            2.1.2.1 Si calen proves	addicionals, cal validar  que no existeixin condicions anormals.      
-  2.2 En cas d’haver trobat errors en l’execució de les proves, s’haurà de veure si aquests errors han estat deguts a:     
+      2.1.2 Es valida si calen proves addicionals.      
+            2.1.2.1 Si calen proves addicionals, cal validar  que no existeixin condicions anormals.      
+  2.2 En cas d’haver trobat errors en l’execució de les proves, s’haurà de veure si aquests errors han estat deguts a:         
       2.2.1 Un defecte de programari.     
       2.2.2 Un defecte del disseny de les proves.     
 

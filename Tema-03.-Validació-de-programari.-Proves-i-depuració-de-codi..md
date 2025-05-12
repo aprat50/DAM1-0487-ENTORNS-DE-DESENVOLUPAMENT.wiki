@@ -4,9 +4,7 @@
 
 ### PERQUÈ FER PROVES?    
 
-És molt important realitzar proves abans de lliurar la versió definitiva de l'aplicació desenvolupada. Una aplicació informàtica no pot arribar    
-a les mans d’un usuari final amb errades, ja que donarà la sensació de manca de professionalitat. El fet que una aplicació tingui errades disminuirà    
-la confiança per part dels usuaris, i pot afectar a oportunitats futures.    
+És molt important realitzar proves abans de lliurar la versió definitiva de l'aplicació desenvolupada. Una aplicació informàtica no pot arribar a les mans d’un usuari final amb errades, ja que donarà la sensació de manca de professionalitat. El fet que una aplicació tingui errades disminuirà la confiança per part dels usuaris, i pot afectar a oportunitats futures.    
 
 ### EL FACTOR HUMÀ EN EL DESENVOLUPAMENT DE PROGRAMARI    
 

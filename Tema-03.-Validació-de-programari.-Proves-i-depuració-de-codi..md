@@ -138,7 +138,7 @@ Cal identificar les condicions, restriccions i continguts de les entrades i les 
 > 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12  Valors vàlids    
 > 13, 14, 15, ... Valors invàlids.     
 
-Tècnica de la Partició d'Equivalència: aquesta tècnica divideix el camp d'entrada en classes de dades que tendeixen a exercitar determinades funcions del software. 
+**Tècnica de la Partició d'Equivalència**: aquesta tècnica divideix el camp d'entrada en classes de dades que tendeixen a exercitar determinades funcions del software. 
 Representa un conjunt de valors vàlids i no vàlids.    
 
 Si un paràmetre d'entrada ha d'estar comprès en un cert rang, apareixen 3 classes d'equivalència: por sota, en i por sobre del rang.           

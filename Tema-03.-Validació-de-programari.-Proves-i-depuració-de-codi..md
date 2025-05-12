@@ -100,7 +100,8 @@ COMPLEXITAT CICLOMÀTICA:
 
 És una mesura que determina el número màxim de camins independents d’un mòdul d’un programa.         
       
-**CC = E – N + 2**      	
+**CC = E – N + 2**        
+
 E: Nombre de branques           
 N: Nombre de nodes        
 

@@ -37,7 +37,7 @@ Exemple en el Visual Studio Code:
 
 ### OPTIMITZACIÓ DE PROGRAMARI AMB IA (INTEL·LIGÈNCIA ARTIFICIAL)     
 
-En els darrers anys la millora, desplegament i evolució de la IA ha impactat en molts àmbits de la nostra vida, tant en l'àmbit personal com en el laboral, alterant fins i tot la forma de treballar. En un dels àmbits en què ha tingut més impacte és en el del desenvolupament d'aplicacions. Alguns IDE ja incorporen alguna IA en les seves darreres versions.     
+En els darrers anys la millora, desplegament i evolució de la IA ha impactat en molts àmbits de la nostra vida, tant en l'àmbit personal com en el laboral, incidint fins i tot la forma de treballar. En un dels àmbits en què ha tingut més impacte és en el del desenvolupament d'aplicacions. Alguns IDE ja incorporen alguna IA en les seves darreres versions.     
 La IA pot ser utilitzada en molts aspectes en el procés de desenvolupament de codi. Des del punt de vista dels entorns de desenvolupament les eines que més ens interessen són les de generació de codi (code generation) o assistents de codi (code assistant)     
 Aquestes eines estan dissenyades per comprendre el context del nostre codi i oferir recomanacions intel·ligents mentre escrius. Poden autocompletar fragments de codi, suggerir mètodes i funcions rellevants, proporcionar exemples de codi i molt més.    
 El secret darrere d'aquestes eines radica en els algoritmes d'intel·ligència artificial (IA) i aprenentatge automàtic (ML) que s'entrenen amb una gran quantitat de dades de codi font existent.      
